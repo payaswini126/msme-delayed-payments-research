@@ -1,0 +1,1389 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="ctl00_Head1"><meta charset="UTF-8" /><title>
+	MSME SAMADHAAN - Delayed Payment Monitoring System
+</title><meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport" />
+    
+
+    <script src="../newbootstrap/jquery.min.js"></script>
+    <link href="../newbootstrap/bootstrap/css/bootstrap.css" rel="stylesheet" type="text/css" /><link href="../newbootstrap/ionicons.min.css" rel="stylesheet" /><link href="../newbootstrap/font-awesome.min.css" rel="stylesheet" /><link href="../newbootstrap/plugins/datatables/dataTables.bootstrap.css" rel="stylesheet" type="text/css" /><link href="../newbootstrap/dist/css/AdminLTE.css" rel="stylesheet" type="text/css" /><link href="../newbootstrap/dist/css/skins/_all-skins.min.css" rel="stylesheet" type="text/css" /><link href="../newbootstrap/bootstrap/css/style.css" rel="stylesheet" type="text/css" />
+    <style type="text/css">
+        .ajax__calendar_container
+        {
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body class="skin-black layout-top-nav">
+    <form name="aspnetForm" method="post" action="./MSEFC_Welcome.aspx" id="aspnetForm">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="OBOmS8G89FxiPSSHoZFCzhh6f9riPkO0hLtqE/3vNXW3UOGh77dUnOcKTBZcK/fV+SdyvWhUlRzA7Q2d5qCpZtIZo/GCTFsg/mS7A3UslOTIXxCj27qlzmweBmI5fwovFU9V1/41DoV3PnNaqM/1cLx/yrP5F8uy4QQ4bg3NSFfDHEsKz8fAM4ggdOTvGpdJRDbHUbzlK5l6ErpMdZe4wQlDsK907107nHaSnJHYaTobX5U23y7AMhYcel+d+XegF6Z5rgPumnw3RBm5flJGheurm32WGr9I2oWQgElg0CFbM5W1qbW+iFyIs3arCCM4d3blmCmWkBMAmSp2u4RnImYEhUj65SO48IS3STcgwh5cKh3qHifAJdUHa3Djm7ObHNuqyoCWs/YQA+o4iZ3x27DZ1Ojo9agBZfaaDlaf5QD8JZIajhXmVgO1pwXY3YlktUF90Bz/f6ygsfQgUd5XzHecN6NfxV90IxZWF5J6ie3THpmWS2qfkqNNsyayxVObnRa0OAFtw7tBvGGW39MnPZCVn+5tebVkKJhkEj5sRngYHChV+M4kXkU6aly03dry3VGduRmWCQrulKnwSoylqQ==" />
+
+
+<script src="/ScriptResource.axd?d=aGOdD8py3awJHl8Qs-WXQnPFVlN1vV_qHy-tnniRJlGvdEHqyKGVo0i9OCue7lrBVtv6XqfibtbTj_fhHjWkJ_ZexsSuiW5GTppGvV1EDj-CkOjwnuQkZoPktaDMYkdjv6ZVuP_2K1MNIZZ7GLIqsQ2&amp;t=49337fe8" type="text/javascript"></script>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="61454FFC" />
+<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="0LeR9PPtX8Kf6MCJ4Hoh6JIUFCdi4cvjQho9DgqbwToO7AcN6WN4kzTezSM4ukw9WhtFBhslWdYjPq3odKNv9XBvNIuPV2fJPkOVI1h1s66eAEIs2u0p97/Bdqla86YPR5JMi4KEKYs=" />
+        
+        <div class="wrapper">
+            
+            
+            <div style="background-color: #449d44; padding: 5px; text-align: center">
+                <div class="row">
+                    <div class="col-sm-3 col-md-3 ">
+                        <img alt="logo" src="../images/LogoUser.png" width="180px" hspace="20" vspace="10" />
+                        <div class=" hidden-sm hidden-md hidden-lg">
+                            <div style="color: White; vertical-align: bottom">
+                                <font size="3">
+                                    <span id="ctl00_Label5" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">MSME <i>SAMADHAAN</i>- Delayed Payment Monitoring System</span>
+                                </font>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-md-6 col-xs-6 hidden-xs">
+                        <div style="color: White; vertical-align: bottom">
+                            <font size="5">
+                                <span id="ctl00_Label2" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Ministry of Micro Small and Medium Enterprises</span>
+                            </font>
+                            <br />
+                            <font size="3">
+                                <span id="ctl00_Label3" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">(Government of India)</span>
+                            </font>
+                            <br />
+                            <font size="5">
+                                <span id="ctl00_Label4" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">MSME <i>SAMADHAAN</i>- Delayed Payment Monitoring System</span>
+                            </font>
+                        </div>
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-xs-3 hidden-xs">
+                        <img alt="MSME" src="../imgslider/swach-bharat.png" hspace="5" vspace="5" />
+                    </div>
+                </div>
+            </div>
+            <header class="main-header">   
+           
+        <nav class="navbar navbar-static-top">
+        
+          <div class="container">
+          
+            <div class="navbar-header">
+                 
+            
+              <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse">
+                <i class="fa fa-bars"></i>
+              </button>
+            </div>
+            <!-- Collect the nav links, forms, and other content for toggling -->
+            <div class="collapse navbar-collapse pull-left" id="navbar-collapse">
+              <ul class="nav navbar-nav" >
+                
+                 
+                  
+
+                <li> 
+                <a>
+                <select name="ctl00$ddllaguage" id="ctl00_ddllaguage" class="btn btn-primary active form-control" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">
+	<option selected="selected" value="en-us" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">English</option>
+	<option value="hi-in" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">हिंदी</option>
+
+</select>
+                        </a> 
+                        </li>     
+                        
+                <li> <a href="MSEFC_MSMEEntValidation.aspx"   > 
+               <strong>
+            <span id="ctl00_Label1" class="btn btn-info active form-control" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Case Filing for Entrepreneur/MSE Units</span>  
+             </strong> 
+             </a></li>               
+                <li> <a href="MSEFC_Entrepreneur_status.aspx"  > 
+               <strong>
+            <span id="ctl00_lblstatus" class="btn btn-success active form-control" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Check Case Status</span>                 
+               
+              </strong> </a>
+              </li>
+
+           
+                   <li class="dropdown messages-menu">
+                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                    <b  class="btn btn-warning form-control" >
+                    <span id="ctl00_lblfactsheet" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Factsheets</span>&nbsp;&nbsp;<span class="caret"></span>
+                    </b>
+                    </a>
+                   <ul class="dropdown-menu"  role="menu">
+                        
+                       
+                        <li><a href="MSEFC_CategoryAmtAge_Rpt.aspx"><b><span id="ctl00_Label21" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Age-Category Amount Wise  Report</span> </b></a></li>
+
+                       <li><a href="MSEFC_GovtMutlRpt.aspx"><b><span id="ctl00_Label20" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Govt. Agency Mutual Settlement</span> </b><img alt="NEW" src="../Images/new.gif" /></a></li>
+                       <li><a href="MSEFC_StatePendingRpt.aspx"><b><span id="ctl00_Label17" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">State Pending Report</span> </b><img alt="NEW" src="../Images/new.gif" /></a></li>
+                       <li><a href="MSEFC_DistrictPendingRpt.aspx"><b><span id="ctl00_Label18" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">District Pending Report</span> </b></a></li>
+
+
+                <li><a href="MSEFC_PublicReport.aspx?BCat=1"><b><span id="ctl00_lblministry" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Central Ministry</span> </b></a></li>
+               <li><a href="MSEFC_PublicReport.aspx?BCat=2"><b><span id="ctl00_lbldept" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Central Department</span> </b></a></li>
+               <li><a href="MSEFC_PublicReport.aspx?BCat=3"><b><span id="ctl00_lblPSU" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Central PSU</span> </b></a></li>
+               <li><a href="MSEFC_PublicReport.aspx?BCat=4"><b><span id="ctl00_lblzone" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Railway Zones</span> </b></a></li>
+               <li><a href="MSEFC_PublicReport.aspx?BCat=5"><b><span id="ctl00_lbldivision" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Railway Divisions</span> </b></a></li>
+               <li><a href="MSEFC_PublicReport.aspx?BCat=6"><b><span id="ctl00_lblofc" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Ordnance Factories</span> </b></a></li>
+                <li><a href="MSEFC_PublicReport.aspx?BCat=7"><b><span id="ctl00_lblstate" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">State Govt.</span> </b></a></li>
+               <li><a href="MSEFC_StateWise_AgeRpt.aspx"><b><span id="ctl00_Label15" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Age-State Wise Pendency Report</span> </b></a></li>
+                <li><a href="MSEFC_ExcelReport.aspx"><b><span id="ctl00_Label6" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Support and Outreach Dashboard</span> </b></a></li>
+                 <li><a href="MSEFC_CategoryPendingAge.aspx"><b><span id="ctl00_Label7" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Age-Category Wise Pendency Report</span> </b></a></li>
+                 <li><a href="MSEFC_ExcelReport_DistrictAgeRpt.aspx"><b><span id="ctl00_Label8" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Age-District Wise Pendency Report</span> </b></a></li>  
+                  
+                  <li><a href="MSEFC_CPSETReDs_Status.aspx"><b><span id="ctl00_Label10" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">CPSEs Onboarded On TReDS Platform</span> </b></a></li>
+                  <li><a href="MSEFC_ReportAllAmount.aspx"><b><span id="ctl00_Label11" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">All Category Amount Report</span> </b></a></li>
+                <li><a href="MSEFC_StateRPTAmountDate.aspx"><b><span id="ctl00_Label16" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">FY State Wise Report</span> </b>
+               <li><a href="MSEFC_CouncilRPTAmountDate.aspx"><b><span id="ctl00_Label22" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">FY Council  Wise Report</span> </b>
+                    <li><a href="MSEFC_CouncilRPTCasesDate.aspx"><b><span id="ctl00_Label9" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">FY Council  Wise Cases Report</span> </b>
+                     <li><a href="MSEFC_ReportAllPendingAmount.aspx"><b><span id="ctl00_Label13" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Pending Amount Report</span> </b><img alt="NEW" src="../Images/new.gif" /></a></li>
+                    <li><a href="MSEFC_Welcome1.aspx"><b><span id="ctl00_Label19" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Dashboard Amount Report</span> </b></a></li>
+
+
+                 <li><a href="MSEFC_PublicGroupAmtRpt.aspx"><b><span id="ctl00_Label14" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">CPSEs Group Report with Amount</span> </b></a></li>
+                  <li><a href="MSEFC_PanReport.aspx"><b><span id="ctl00_Label12" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">PAN/GSTN Report</span> </b></a></li>
+                 </ul>
+                  </li>
+              </ul>
+                 
+            </div><!-- /.navbar-collapse -->
+            <!-- Navbar Right Menu -->
+              <div class="navbar-custom-menu">
+                <ul class="nav navbar-nav">
+                 
+                  <li class="dropdown messages-menu" >
+               
+                    <a style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);" href="OfficerLogin.aspx"  ><b><span id="ctl00_lblofficerlog">OFFICER LOGIN</span></b></a>
+                    
+                  </li>
+                  <li class="dropdown messages-menu">
+               
+                    <a href="MSEFC_Welcome.aspx"><img src="../images/iconhome.png" alt="Home" title="Home" class="iconhft"/></a>
+                    
+                  </li>
+                                   
+                  
+                </ul>
+              </div><!-- /.navbar-custom-menu -->
+          </div><!-- /.container-fluid -->
+        </nav>
+      </header>
+            <div>
+                
+    <link href="https://champions.gov.in/MyMsme/bottom-right/css/themes/simple.min.css" rel="stylesheet">
+<script src="https://champions.gov.in/MyMsme/bottom-right/dist/js/jquery.min.js" type="text/javascript"></script>
+<script type="text/javascript" src="https://champions.gov.in/MyMsme/bottom-right/dist/js/jquery.marquee.js"></script>
+  <script type="text/javascript">
+      $(function () {
+          $('#divbottomright').delay(25000).fadeOut('slow');
+
+      });
+      $(function () {
+          $('#marquee-vertical').marquee();
+      });
+
+    </script>
+     <script>
+         $(document).ready(function () {
+             $("#myModal").modal('show');
+         });
+    </script>
+    <div class="content-wrapper">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="box box-solid">
+                    
+                    <!-- /.box-header -->
+                    <div class="box-body1">
+                        <div id="carousel-example-generic" class="carousel slide" data-ride="carousel">
+                            
+                            <div class="carousel-inner">
+                               
+                                <div class="item active">
+                                    <img src="../imgslider/BANNER.png" alt="First slide" width="100%">
+                                </div>
+                                <div class="item">
+                                    <img src="../imgslider/BANNER1.png" alt="Third slide" width="100%">
+                                </div>
+                                
+                                
+                                
+                            </div>
+                            <a class="left carousel-control" href="#carousel-example-generic" data-slide="prev">
+                                <span class="fa fa-angle-left"></span></a><a class="right carousel-control" href="#carousel-example-generic"
+                                    data-slide="next"><span class="fa fa-angle-right"></span></a>
+                        </div>
+                    </div>
+                    <!-- /.box-body -->
+                </div>
+                <!-- /.box -->
+            </div>
+            <!-- /.col -->
+        </div>
+         <span style="width: 100%; color:Green;font-size:17px;text-align:center">
+             <marquee behavior="scroll" direction="left" scrollamount="8" onmouseover="stop()" onmouseout="start()"><strong><img alt="NEW" src="../Images/new.gif" />"You are requested to file your delayed payment application at the MSME ODR Portal.
+All new delayed payment applications will now be filed at the MSME ODR Portal which can be accessed at: <a href="https://odr.msme.gov.in/" target="_blank"> https://odr.msme.gov.in/</a></strong></marquee>
+   
+    </span>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-12">
+                    <div class="box box-primary">
+                        <div class="box-body">
+                            <div style="text-align: center;">
+                                <span style="font-size: 24px">
+                                    <span id="ctl00_ContentPlaceHolder1_lblfiledbyMSE">Applications & Cases status of Micro and Small Units (MSEs)</span>
+                                </span>
+                            </div>
+                            <div class="col-lg-12 ">
+                                
+                                <div class="col-lg-4 col-md-4 col-xs-12 col-sm-6">
+                                    <div class="small-box bg-aqua">
+                                        <div class="inner" style="height: 150px">
+                                            <h3>
+                                                2,56,892</h3>
+                                            <p style="font-size:22px;font-weight:bold">
+                                                <span id="ctl00_ContentPlaceHolder1_lblTotalfiledbyMSE">Applications filed by MSEs</span>
+                                            </p>
+                                        </div>
+                                        <div class="small-box-footer">
+                                            
+                                            &nbsp; <a href="MSEFC_ReportWelcome.aspx?InnerRpt=1" style="color: White" class="small-box-footer">
+                                                <span id="ctl00_ContentPlaceHolder1_Label7">More info</span>
+                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 col-md-4 col-xs-12 col-sm-6">
+                                    <div class="small-box bg-orange">
+                                        <div class="inner" style="height: 150px">
+                                            <h3>
+                                                24240</h3>
+                                            <p style="font-size:22px;font-weight:bold">
+                                                <span id="ctl00_ContentPlaceHolder1_lblSettleH">Applications Mutually Settled</span>
+                                            </p>
+                                        </div>
+                                        <div class="small-box-footer">
+                                            &nbsp; <a href="MSEFC_ReportWelcome.aspx?InnerRpt=1" style="color: White" class="small-box-footer">
+                                                <span id="ctl00_ContentPlaceHolder1_Label14">More info</span>
+                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 col-md-4 col-xs-12 col-sm-6">
+                                    <div class="small-box bg-yellow">
+                                        <div class="inner" style="height: 150px">
+                                            <h3>
+                                                32962</h3>
+                                            <p style="font-size:22px;font-weight:bold">
+                                                <span id="ctl00_ContentPlaceHolder1_ltPendingAppH">Applications yet to be viewed by MSEFC Council</span>
+                                            </p>
+                                        </div>
+                                        <div class="small-box-footer">
+                                            &nbsp; <a href="MSEFC_ReportWelcome.aspx?InnerRpt=1" style="color: White" class="small-box-footer">
+                                                <span id="ctl00_ContentPlaceHolder1_Label20">More info</span>
+                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                  <div class="col-lg-4 col-md-4 col-xs-12 col-sm-6">
+                                    <div class="small-box bg-aqua">
+                                        <div class="inner" style="height: 150px">
+                                            <h3>
+                                                82500</h3>
+                                            <p style="font-size:22px;font-weight:bold">
+                                                <span id="ctl00_ContentPlaceHolder1_lbltrejectH">Applications Rejected by MSEFC Council</span>
+                                            </p>
+                                        </div>
+                                        <div class="small-box-footer">
+                                            &nbsp; <a href="MSEFC_ReportWelcome.aspx?InnerRpt=1" style="color: White" class="small-box-footer">
+                                                <span id="ctl00_ContentPlaceHolder1_Label12">More info</span>
+                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-lg-4 col-md-4 col-xs-12 col-sm-6">
+                                    <div class="small-box bg-green">
+                                        <div class="inner" style="height: 150px">
+                                            <h3>
+                                                65602</h3>
+                                            <p style="font-size:22px;font-weight:bold">
+                                                <span id="ctl00_ContentPlaceHolder1_lblDisposedH">Cases Disposed by MSEFC Council</span>
+                                            </p>
+                                        </div>
+                                        <div class="small-box-footer">
+                                            &nbsp; <a href="MSEFC_ReportWelcome.aspx?InnerRpt=1" style="color: White" class="small-box-footer">
+                                                <span id="ctl00_ContentPlaceHolder1_Label16">More info</span>
+                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-lg-4 col-md-4 col-xs-12 col-sm-6">
+                                    <div class="small-box bg-blue">
+                                        <div class="inner" style="height: 150px">
+                                            <h3>
+                                                51588</h3>
+                                            <p style="font-size:22px;font-weight:bold">
+                                                <span id="ctl00_ContentPlaceHolder1_lblapproveH">Cases Currently under Consideration by MSEFC</span>
+                                            </p>
+                                        </div>
+                                        <div class="small-box-footer">
+                                            &nbsp; <a href="MSEFC_ReportWelcome.aspx?InnerRpt=1" style="color: White" class="small-box-footer">
+                                                <span id="ctl00_ContentPlaceHolder1_Label10">More info</span>
+                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            <div class="col-lg-6 ">
+                                
+                              
+                            </div>
+                            <div class="col-lg-6 ">
+                                
+                               
+
+                              
+
+                                
+
+                            </div>
+
+                            <div class="col-lg-6 ">
+                                
+
+                               
+
+                                
+
+                              
+
+
+
+                            </div>
+                            
+                            <div class="col-lg-12 ">
+                            </div>
+                            <div class="col-lg-12 ">
+                                <div class="widget widget_tab">
+                                    <ul id="myTab" class="nav nav-tabs">
+                                        <li class="active"><a href="#CastCat1" data-toggle="tab"><b>
+                                            <span id="ctl00_ContentPlaceHolder1_cat1">Case Category 1</span>
+                                        </b></a></li>
+                                        <li class=""><a href="#CastCat2" data-toggle="tab"><b>
+                                            <span id="ctl00_ContentPlaceHolder1_cat2">Case Category 2</span>
+                                        </b></a></li>
+                                        <li class=""><a href="#CastCat3" data-toggle="tab"><b>
+                                            <span id="ctl00_ContentPlaceHolder1_cat3">Case Category 3</span>
+                                        </b></a></li>
+                                        <li class=""><a href="#CastCat4" data-toggle="tab"><b>
+                                            <span id="ctl00_ContentPlaceHolder1_cat4">Total Cases</span>
+                                        </b></a></li>
+                                    </ul>
+                                    <div id="myTabContent" class="tab-content clearfix">
+                                        <div class="tab-pane fade active in" id="CastCat1">
+                                            <div class="col-lg-12 ">
+                                                <div class="content-header inner" style="text-align: center">
+                                                    <span style="font-size: 24px; text-align: center">
+                                                        
+                                                        <span id="ctl00_ContentPlaceHolder1_Label6">Cases filed in MSE Facilitation Council (MSEFC) after 30/10/2017 (i.e. after Launch of MSME-Samadhaan)</span>
+                                                    </span>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6 ">
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class="small-box bg-aqua">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                117190</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblCaseFiledfrom30">Cases Filed</span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            
+                                                            &nbsp; <a href="MSEFC_ReportWelcome.aspx?InnerRpt=1" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblCaseMoreRpt30">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class=" small-box bg-red">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                31227.59</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblAmtPblCasefrom30">Amount Payable (Rs. Crore)</span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            &nbsp; <a href="MSEFC_ReportWelcome.aspx?OuterRpt=2" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblAmtMoreRpt30">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6">
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class="small-box bg-yellow">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                65602</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblDisposedCasefrom30">Cases Disposed</span>
+                                                            </p>
+                                                            <br />
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            &nbsp; <a href="MSEFC_ReportWelcome.aspx?InnerRpt=1" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblDisposedCaseRpt30">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class="small-box bg-green">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                9314.20</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblDisposedCaseAmt30">Amount Involved in Disposed Cases (Rs. Crore)</span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            
+                                                            &nbsp; <a href="MSEFC_ReportWelcome.aspx?OuterRpt=2" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblRptDisposedCase30">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="content-header inner" style="text-align: left">
+                                                    <span style="font-size: 15px;font-weight:bold; text-align: left">
+                                                        
+                                                      <span id="ctl00_ContentPlaceHolder1_lblcastcat1">*Sum of cases currently under MSEFC & cases disposed by MSEFCs after 30/10/2017.</span>
+                                                     
+                                                    </span>
+                                                </div>
+                                        </div>
+                                        <div class="tab-pane fade" id="CastCat2">
+                                            <div class="col-lg-12 ">
+                                                <div class="content-header inner" style="text-align: center">
+                                                    <span style="font-size: 23px; text-align: center">
+                                                        
+                                                        <span id="ctl00_ContentPlaceHolder1_lbloldCasefiledMSEs">Cases filed in MSE Facilitation Council (MSEFC) before 30/10/2017 (i.e. before Launch of MSME-Samadhaan)</span>
+                                                    </span>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6 ">
+                                                
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class="small-box bg-aqua">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                4913</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblNoofCasesfiled">Cases Filed</span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            
+                                                            &nbsp; <a href="MSEFC_Open_Report2.aspx?CData=1" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_Label4">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class=" small-box bg-red">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                1962.02</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblamountpayable">Amount Payable (Rs. Crore)</span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            
+                                                            &nbsp; <a href="MSEFC_Open_Report2.aspx?CData=1" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_Label1">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6">
+                                                
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class="small-box bg-yellow">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                4117</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblcasedispose">Cases Disposed</span>
+                                                            </p>
+                                                            <br />
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            &nbsp; <a href="MSEFC_Open_Report2.aspx?CData=1" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_Label2">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class="small-box bg-green">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                1366.58</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblamountdis">Amount Involved in Disposed Cases (Rs. Crore)</span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            &nbsp; <a href="MSEFC_Open_Report2.aspx?CData=1" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_Label3">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="content-header inner" style="text-align: left">
+                                                    <span style="font-size: 15px;font-weight:bold; text-align: left">
+                                                        
+                                                      <span id="ctl00_ContentPlaceHolder1_lblcastcat2">*Includes cases disposed before launch of SAMADHAAN by MSEFC(i.e. 30.10.2017)</span>
+                                                    
+                                                    </span>
+                                                </div>
+                                        </div>
+                                        <div class="tab-pane fade" id="CastCat3">
+                                            <div class="col-lg-12 ">
+                                                <div class="content-header inner" style="text-align: center">
+                                                    <span style="font-size: 24px; text-align: center">
+                                                        
+                                                        <span id="ctl00_ContentPlaceHolder1_Label9">Cases filed directly by MSME Facilitation Council (MSEFC) after (01/08/2018)</span>
+                                                    </span>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6 ">
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class="small-box bg-aqua">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                348</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblCouncilCase01">Cases Filed</span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            
+                                                            &nbsp; <a href="MSEFC_Open_Report2.aspx?CData=2" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblmoreCouncilCase01">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class=" small-box bg-red">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                260.77</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblCouncilCasePblAmt01">Amount Payable (Rs. Crore)</span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            &nbsp; <a href="MSEFC_Open_Report2.aspx?CData=2" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblmoreCouncilPblAmt01">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6">
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class="small-box bg-yellow">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                174</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblCouncilCaseClose01">Cases Disposed</span>
+                                                            </p>
+                                                            <br />
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            &nbsp; <a href="MSEFC_Open_Report2.aspx?CData=2" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblmoreCouncilCaseClose01">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class="small-box bg-green">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                60.19</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblCaseCloseAmt01">Amount Involved in Disposed Cases (Rs. Crore)</span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            &nbsp; <a href="MSEFC_Open_Report2.aspx?CData=2" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblmoreCaseCloseAmt01">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="content-header inner" style="text-align: left">
+                                                    <span style="font-size: 15px;font-weight:bold; text-align: left">
+                                                        
+                                                      <span id="ctl00_ContentPlaceHolder1_lblcastcat3">*Includes Cases disposed by MSEFC which were directly filed by MSEFCs after (01/08/2018) .</span>
+                                                   
+                                                    </span>
+                                                </div>
+                                        </div>
+                                        <div class="tab-pane fade" id="CastCat4">
+                                            <div class="col-lg-12 ">
+                                                <div class="content-header inner" style="text-align: center">
+                                                    <span style="font-size: 24px; text-align: center">
+                                                        
+                                                        <span id="ctl00_ContentPlaceHolder1_Label15">Total Cases filed in MSE Facilitation Council (MSEFC)</span>
+                                                    </span>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6 ">
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class="small-box bg-aqua">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                122454</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblallCases">Cases Filed</span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            
+                                                            &nbsp; <a href="MSEFC_Council_Report.aspx" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblmoreallCases">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class=" small-box bg-red">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                33450.41</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblletallcaseamt">Amount Payable (Rs. Crore)</span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            &nbsp; <a href="MSEFC_Council_Report.aspx" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblmoreallcaseamt">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="col-lg-6">
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class="small-box bg-yellow">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                69897</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblallCaseClose">Cases Disposed</span>
+                                                            </p>
+                                                            <br />
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            &nbsp; <a href="MSEFC_Council_Report.aspx" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblmoreallCaseClose">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                                <div class="col-lg-6 col-xs-6">
+                                                    <div class="small-box bg-green">
+                                                        <div class="inner" style="height: 150px">
+                                                            <h3>
+                                                                10740.99</h3>
+                                                            <p style="font-size:18px;font-weight:bold">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblallCaseCloseamt">Amount Involved in Disposed Cases (Rs. Crore)</span>
+                                                            </p>
+                                                        </div>
+                                                        <div class="small-box-footer">
+                                                            &nbsp; <a href="MSEFC_Council_Report.aspx" style="color: White" class="small-box-footer">
+                                                                <span id="ctl00_ContentPlaceHolder1_lblmoreallCaseCloseamt">More info</span>
+                                                                <i class="fa fa-arrow-circle-right"></i></a>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                            <div class="content-header inner" style="text-align: left">
+                                                    <span style="font-size: 15px;font-weight:bold; text-align: left">
+                                                        
+                                                      <span id="ctl00_ContentPlaceHolder1_lblcastcat4">*sum of cases filed in case category 1, 2 and 3</span>
+                                                 
+                                                    </span>
+                                                </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                            
+                        </div>
+                    </div>
+                    
+                </div>
+                <div class="col-md-12">
+                    <div class="box box-warning">
+                        <div class="box-body">
+                            <p style="text-align: justify;">
+                                <strong>
+                                    <span id="ctl00_ContentPlaceHolder1_lblDelayedPayments">MSME <strong>SAMADHAAN</strong>- Delayed Payments to Micro and Small Enterprises under Micro, Small and Medium Enterprise Development (MSMED) Act, 2006</span>
+                                </strong>
+                            </p>
+                            <p>
+                                <a href="../../WriteReadData/DocumentFile/MSMED2006act.pdf"><b>The MSMED Act, 2006 (Dealing
+                                    with Delayed Payment)</b>
+                                    <img alt="NEW" src="../Images/new.gif" /></a>
+                            </p>
+                            
+                            <p style="text-align: justify">
+<strong>Related Provision</strong></p>
+<p style="text-align: justify;">                              
+The Micro, Small and Medium Enterprise Development (MSMED) Act, 2006 contains provisions
+of Delayed Payment to Micro and Small Enterprise (MSEs). (Section 15- 24). State
+Governments to establish Micro and Small Enterprise Facilitation Council (MSEFC)
+for settlement of disputes on getting references/filing on Delayed payments. (Section
+20 and 21)
+</p> <p style="text-align: justify">
+<strong>Nature of assistance</strong></p>
+<p style="text-align: justify">
+MSEFC of the State after examining the case filed by MSE unit will issue directions
+to the buyer unit for payment of due amount along with interest as per the provisions
+under the MSMED Act 2006.
+</p>
+<p style="text-align: justify">
+<strong>Who can apply</strong></p>
+<p style="text-align: justify">
+Any Micro or small enterprise having valid Udyam Registration can apply.
+</p>
+<p style="text-align: justify">
+<strong>Salient Features </strong>
+</p>
+<p>
+The buyer is liable to pay compound interest with the monthly rests to the supplier
+on the amount at the three times of the bank rate notified by RBI in case he does
+not make payment to the supplier for his supplies of goods or services within 45
+days of the acceptance of the goods/service rendered. (Section 16)
+</p>
+<p>
+State Governments to notify (i) Authority for filing Entrepreneur Memorandum (ii)
+Rules of MSEFC and (iii) Constitution of MSEFC.</p>
+<p>
+All States/UTs have notified Authority for Filing Entrepreneur's Memorandum, have Notified rules
+of MSEFC and all the 37 States/UTs have constituted MSEFCs, as per provisions laid
+down under MSMED Act 2006.
+</p>
+<p>
+Every reference made to MSEFC shall be decided within a period of ninety days from
+the date of making such a reference as per provisions laid in the Act.
+</p>
+<p>
+If the Appellant (not being the supplier) wants to file an appeal, no application
+for setting aside any decree or award by the MSEFC shall be entertained by any court
+unless the appellant (not being supplier) has deposited with it, the 75% of the
+award amount. (Section 19)
+</p>
+<p style="text-align: justify">
+<strong>Implementation</strong></p>
+<p>
+The provisions under the Act are implemented by MSEFC chaired by Director of Industries
+of the State /UT having administrative control of the MSE units. State Government/UTs
+are requested to ensure that the MSE Facilitation Council hold meetings regularly
+and delayed payment cases are decided by the Councils within a period of 90 days
+as stipulated in the MSMED Act, 2006.</p>
+<p style="text-align: justify">
+<strong>MSME Samadhaan Portal - Ease of filing application under MSEFC, an Initiative from Ministry of MSME, Govt. of India</strong>
+</p>
+<p>
+Ministry of MSME has taken an initiative for filing online application by the supplier MSE unit against the buyer of goods/services before the concerned MSEFC of his/her State/UT. These will be viewed by <a href="MSEFC_Open_Report.aspx" style="text-decoration:none; color:black">MSEFC</a> Council for their actions. These will be also visible to Concerned Central Ministries, Departments, CPSEs, State Government, etc for pro-active actions. </p>
+                        </div>
+                    </div>
+
+
+                   
+
+
+
+                </div>
+            </div>
+        </div>
+        <div style="border-top: 1px solid black; margin-top: 60px">
+            <script src="../newjs/jssor.slider-24.1.5.min.js" type="text/javascript"></script>
+            <script type="text/javascript">
+                jssor_1_slider_init = function () {
+
+                    var jssor_1_options = {
+                        $AutoPlay: 1,
+                        $Idle: 0,
+                        $SlideDuration: 5000,
+                        $SlideEasing: $Jease$.$Linear,
+                        $PauseOnHover: 4,
+                        $SlideWidth: 140,
+                        $Cols: 7
+                    };
+
+                    var jssor_1_slider = new $JssorSlider$("jssor_1", jssor_1_options);
+
+                    /*responsive code begin*/
+                    /*remove responsive code if you don't want the slider scales while window resizing*/
+                    function ScaleSlider() {
+                        var refSize = jssor_1_slider.$Elmt.parentNode.clientWidth;
+                        if (refSize) {
+                            refSize = Math.min(refSize, 1380);
+                            jssor_1_slider.$ScaleWidth(refSize);
+                        }
+                        else {
+                            window.setTimeout(ScaleSlider, 30);
+                        }
+                    }
+                    ScaleSlider();
+                    $Jssor$.$AddEvent(window, "load", ScaleSlider);
+                    $Jssor$.$AddEvent(window, "resize", ScaleSlider);
+                    $Jssor$.$AddEvent(window, "orientationchange", ScaleSlider);
+                    /*responsive code end*/
+                };
+            </script>
+            <style></style>
+            <div id="jssor_1" style="position: relative; margin: 0 auto; top: 0px; left: 0px; width: 980px; height: 70px; overflow: hidden; visibility: hidden;">
+                <!-- Loading Screen -->
+                <div data-u="loading" style="position: absolute; top: 0px; left: 0px; background: url('Images/award/loading.gif') no-repeat 50% 50%; background-color: rgba(0, 0, 0, 0.7);">
+                </div>
+                <div data-u="slides" style="cursor: default; position: relative; top: 0px; left: 0px; width: 980px; height: 70px; overflow: hidden;">
+                    <div>
+                        <a href="http://digitalindia.gov.in/">
+                            <img data-u="image" src="../imgslider/award/dp-logo.jpg" />
+                        </a>
+                    </div>
+                    <div>
+                        <a href="http://msme.gov.in/">
+                            <img data-u="image" src="../imgslider/award/msmelogo.jpg" />
+                        </a>
+                    </div>
+                    <a href="https://www.mygov.in/">
+                        <img data-u="image" src="../imgslider/award/my-gov.jpg" />
+                    </a>
+                    <div>
+                        <a href="http://www.nsic.co.in/">
+                            <img data-u="image" src="../imgslider/award/nsic.jpg" />
+                        </a>
+                    </div>
+                    <div>
+                        <a href="http://nic.in/">
+                            <img data-u="image" src="../imgslider/award/niclogo.png" />
+                        </a>
+                    </div>
+                    <div>
+                        <a href="http://my.msme.gov.in/">
+                            <img data-u="image" src="../imgslider/award/mymsmelogo.jpg" />
+                        </a>
+                    </div>
+                    <div>
+                        <a href="http://udyogaadhaar.gov.in/">
+                            <img data-u="image" src="../imgslider/award/UAlogo.jpg" />
+                        </a>
+                    </div>
+                    <div>
+                        <a href="http://khadiindia.net/">
+                            <img data-u="image" src="../imgslider/award/kvic.png" />
+                        </a>
+                    </div>
+                    <div>
+                        <a href="https://www.kviconline.gov.in/">
+                            <img data-u="image" src="../imgslider/award/kvic1.jpg" />
+                        </a>
+                    </div>
+                    <div>
+                        <a href="http://digitalmsme.gov.in">
+                            <img data-u="image" src="../imgslider/award/digitalmsmelogo.png" />
+                        </a>
+                    </div>
+                    <div>
+                        <a href="http://dcmsme.gov.in">
+                            <img data-u="image" src="../imgslider/award/DCMSME.PNG" />
+                        </a>
+                    </div>
+                    <a data-u="any" href="https://wordpress.org/plugins/jssor-slider/" style="display: none">wordpress slider</a>
+                </div>
+            </div>
+            <script type="text/javascript">
+                jssor_1_slider_init();</script>
+        </div>
+    </div>
+    <div class="rectangle" id="divbottomright">
+        <div style="height: 380px">
+            <ul class="list-aggregate" id="marquee-vertical">
+                <li>
+                    <a href="https://udyamregistration.gov.in/searchregistration.aspx" target="_blank">
+                    <img src="https://champions.gov.in/MyMsme/bottom-right/images/smallimg.png"  />
+                    <div class="txtcss">     Buy from MSMEs 
+                    </div></a>
+                </li>
+                <li><a href="https://champions.gov.in/MyMsme/grievance/msmechampions.aspx" target="_blank"><img src="https://champions.gov.in/MyMsme/bottom-right/images/smallimg.png"  />
+                    <div class="txtcss" >
+                    Vocal for <br /> Local                     
+                    </div></a>
+                </li>
+                 <li><a href="https://udyamregistration.gov.in/searchregistration.aspx" target="_blank"><img src="https://champions.gov.in/MyMsme/bottom-right/images/smallimg.png"  />
+                    <div class="txtcss">
+                   Buy from MSMEs                         
+                    </div></a>
+                </li>
+                
+                <li><a href="https://champions.gov.in/MyMsme/grievance/msmechampions.aspx" target="_blank"> <img src="https://champions.gov.in/MyMsme/bottom-right/images/smallimg.png"  />
+                
+                   <div class="txtcss">Atmanirbhar Bharat                       
+                    </div> </a>
+                </li>
+            </ul>
+        </div>
+        <!-- list-wrpaaer -->
+    </div>
+
+   
+
+            </div>
+            <footer class="wrapper footer-wrapper" style="background-color: #449d44; text-align: center; color: #fff">
+         <div class="wrapper bottom-wrapper" style="background-color:white; text-align: center; width:100%"> 
+          
+            <ul class="footer-nav" style="background-color:#ffffff; font-weight:bold; text-align: center; ">
+                
+                <li><a href="MSEFC_Welcome.aspx"><span id="ctl00_lblhome">Home</span></a></li>
+                
+                 <li><a href="../../WriteReadData/DocumentFile/MSMED2006act.pdf">The MSME Act, 2006 (Dealing with Delayed Payment)</a></li>
+               
+                            
+                 <li>  <a href="FAQ.aspx"><span id="ctl00_lblFAQ">FAQ</span></a></li>
+                <li>  <a href="OrderDocument.aspx"><span id="ctl00_lbljudgement">Hon'ble supreme court judgement related to delayed payment</span></a><img alt="NEW" src="../Images/new.gif" /></li>
+               <li>  <a href="CouncilAddress.aspx"><span id="ctl00_lblcounciladd">MSEFC Council Address</span> <img alt="NEW" src="../Images/new.gif" /></a></li>
+		      <li><a href="ContactUs.aspx"><span id="ctl00_lblcontact">Contact Us</span><img alt="NEW" src="../Images/new.gif" /> </a></li>                 
+  
+            </ul>
+
+            </div>
+            
+                
+                    <div class="bottom-right">
+
+  <br />
+                  
+                     <a href="https://twitter.com/minmsme?original_referer=http%3A%2F%2Fmsme.gov.in%2FWeb%2FPortal%2FSocialMedia.aspx&profile_id=2595957175&tw_i=539287566780874752&tw_p=embeddedtimeline&tw_w=483558219873144833" target="_blank" rel="noopener noreferrer">
+            
+                 <img src="../images/icontwitternew.png" alt="twitter" title="Twitter" class="iconhft"/></a>
+                    
+                 
+                  
+                       <a href="https://www.facebook.com/minmsme" target="_blank" rel="noopener noreferrer">
+              
+                <img src="../images/iconfacebooknew.png" alt="Facebook" title="Facebook" class="iconhft"/></a>
+                    
+                 <br />
+                        <div class="container">
+                         <div style="font-size: 15px; text-align: justify; line-height: 20px">
+                                            <span style="color: White"><b>Disclaimer : </b>“The language translation service available on this portal/website is enabled by AI-based solutions to enhance accessibility and is under continuous improvement. The content is machine-generated and may contain errors.”</span>
+                                        </div>
+                            </div>
+                
+                  <br />
+  <span id="ctl00_lblfooter1" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Website Content Managed by Ministry of Micro Small and Medium Enterprises</span>
+<br />
+ <span class="1"></span><a style="color:#fff" href="http://home.nic.in/" target="_blank" rel="noopener noreferrer"> 
+ <span id="ctl00_lblfooter2" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Designed, Developed and Hosted by National Informatics Centre(NIC)</span>
+ </a>.
+ 
+                    
+                    </div>
+
+               
+
+             
+              </footer>
+        </div>
+        
+        <!-- Bootstrap 3.3.2 JS -->
+        <script src="../newbootstrap/bootstrap/js/bootstrap.min.js" type="text/javascript"></script>
+        <!-- DATA TABES SCRIPT -->
+        <script src="../newbootstrap/plugins/datatables/jquery.dataTables.min.js" type="text/javascript"></script>
+        <script src="../newbootstrap/plugins/datatables/dataTables.bootstrap.min.js" type="text/javascript"></script>
+        <!-- SlimScroll -->
+        <script src="../newbootstrap/plugins/slimScroll/jquery.slimscroll.min.js" type="text/javascript"></script>
+        <!-- FastClick -->
+        <script src='../newbootstrap/plugins/fastclick/fastclick.min.js'></script>
+        <!-- AdminLTE App -->
+        <script src="../newbootstrap/dist/js/app.min.js" type="text/javascript"></script>
+        <!-- AdminLTE for demo purposes -->
+        <script src="../newbootstrap/dist/js/demo.js" type="text/javascript"></script>
+        <!-- page script -->
+        <script type="text/javascript">
+
+            $(document).ready(function () {
+                $('#example1').DataTable({
+                    "lengthMenu": [[50, 100, -1], [50, 100, "All"]]
+                });
+            });
+            //        $(function () {
+            //            $("#example1").dataTable();
+            //            $('#example2').dataTable({
+            //                "bPaginate": true,
+            //                "bLengthChange": false,
+            //                "bFilter": false,
+            //                "bSort": true,
+            //                "bInfo": true,
+            //                "bAutoWidth": false
+            //            });
+            //        });
+        </script>
+        <script type="text/javascript">
+            $(function () {
+
+                $('#example2').dataTable({
+                    "bPaginate": false,
+                    "bLengthChange": false,
+                    "bFilter": false,
+                    "bSort": true,
+                    "bInfo": true,
+                    "bAutoWidth": false
+                });
+            });
+    </script>
+         
+    
+    <link rel="stylesheet" href="../../accesibilitycss/accesibility-style-v2.1.css"/>
+    <link href="../../accesibilitycss/open-dyslexic.css" rel="stylesheet"/>
+
+    </form>
+</body>
+
+    <!-- accessibility panel -->
+
+<div
+   class="uwaw uw-light-theme gradient-head uwaw-initial paid_widget"
+   id="uw-main"
+   >
+   <div class="relative second-panel">
+      <h3>Accessibility options by UX4G</h3>
+      <div class="uwaw-close" onclick="closeMain()"></div>
+   </div>
+   <div class="uwaw-body">
+      <div class="h-scroll">
+         <div class="uwaw-features">
+            <div class="uwaw-features__item reset-feature" id="featureItem_sp">
+               <button
+                  id="speak"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+               <span class="uwaw-features__item__icon">
+               <span class="ux4g-icon icon-speaker"> </span>
+               </span>
+               <span class="uwaw-features__item__name">Text To Speech</span>
+               <span
+                  class="tick-active uwaw-features__item__enabled reset-tick"
+                  id="tickIcon_sp"
+                  style="display: none"
+                  >
+               </span>
+               </button>
+            </div>
+            <div class="uwaw-features__item reset-feature" id="featureItem">
+               <button
+                  id="btn-s9"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+                  <span class="uwaw-features__item__icon">
+                  <span class="ux4g-icon icon-bigger-text"> </span> </span
+                     ><span class="uwaw-features__item__name">Bigger Text</span>
+                  <div
+                     class="uwaw-features__item__steps reset-steps"
+                     id="featureSteps"
+                     >
+                     <!-- Steps span tags will be dynamically added here -->
+                  </div>
+                  <span
+                     class="tick-active uwaw-features__item__enabled reset-tick"
+                     id="tickIcon"
+                     style="display: none"
+                     >
+                  </span>
+               </button>
+            </div>
+            <div class="uwaw-features__item reset-feature" id="featureItem-st">
+               <button
+                  id="btn-small-text"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+                  <span class="uwaw-features__item__icon">
+                  <span class="ux4g-icon icon-small-text"> </span> </span
+                     ><span class="uwaw-features__item__name">Small Text</span>
+                  <div
+                     class="uwaw-features__item__steps reset-steps"
+                     id="featureSteps-st"
+                     >
+                     <!-- Steps span tags will be dynamically added here -->
+                  </div>
+                  <span
+                     class="tick-active uwaw-features__item__enabled reset-tick"
+                     id="tickIcon-st"
+                     style="display: none"
+                     >
+                  </span>
+               </button>
+            </div>
+            <div class="uwaw-features__item reset-feature" id="featureItem-lh">
+               <button
+                  id="btn-s12"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+                  <span class="uwaw-features__item__icon">
+                  <span class="ux4g-icon icon-line-hight"> </span>
+                  </span>
+                  <span class="uwaw-features__item__name">Line Height</span>
+                  <div class="uwaw-features__item__steps reset-steps" id="featureSteps-lh">
+                     <!-- Steps span tags will be dynamically added here -->
+                  </div>
+                  <span
+                     class="tick-active uwaw-features__item__enabled reset-tick"
+                     id="tickIcon-lh"
+                     style="display: none"
+                     >
+                  </span>
+               </button>
+            </div>
+            <div class="uwaw-features__item reset-feature" id="featureItem-ht">
+               <button
+                  id="btn-s10"
+                  onclick="highlightLinks()"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+               <span class="uwaw-features__item__icon">
+               <span class="ux4g-icon icon-highlight-links"> </span>
+               </span>
+               <span class="uwaw-features__item__name">Highlight Links</span>
+               <span
+                  class="tick-active uwaw-features__item__enabled reset-tick"
+                  id="tickIcon-ht"
+                  style="display: none"
+                  >
+               </span>
+               </button>
+            </div>
+            <div class="uwaw-features__item reset-feature" id="featureItem-ts">
+               <button
+                  id="btn-s13"
+                  onclick="increaseAndReset()"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+                  <span class="uwaw-features__item__icon">
+                  <span class="ux4g-icon icon-text-spacing"> </span>
+                  </span>
+                  <span class="uwaw-features__item__name">Text Spacing</span>
+                  <div class="uwaw-features__item__steps reset-steps" id="featureSteps-ts">
+                     <!-- Steps span tags will be dynamically added here -->
+                  </div>
+                  <span
+                     class="tick-active uwaw-features__item__enabled reset-tick"
+                     id="tickIcon-ts"
+                     style="display: none"
+                     >
+                  </span>
+               </button>
+            </div>
+            <div class="uwaw-features__item reset-feature" id="featureItem-df">
+               <button
+                  id="btn-df"
+                  onclick="toggleFontFeature()"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+               <span class="uwaw-features__item__icon">
+               <span class="ux4g-icon icon-dyslexia-font"> </span>
+               </span>
+               <span class="uwaw-features__item__name">Dyslexia Friendly</span>
+               <span
+                  class="tick-active uwaw-features__item__enabled reset-tick"
+                  id="tickIcon-df"
+                  style="display: none"
+                  >
+               </span>
+               </button>
+            </div>
+            <div class="uwaw-features__item reset-feature" id="featureItem-hi">
+               <button
+                  id="btn-s11"
+                  onclick="toggleImages()"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+               <span class="uwaw-features__item__icon">
+               <span class="ux4g-icon icon-hide-images"> </span>
+               </span>
+               <span class="uwaw-features__item__name">Hide Images</span>
+               <span
+                  class="tick-active uwaw-features__item__enabled reset-tick"
+                  id="tickIcon-hi"
+                  style="display: none"
+                  >
+               </span>
+               </button>
+            </div>
+            <div
+               class="uwaw-features__item reset-feature"
+               id="featureItem-Cursor"
+               >
+               <button
+                  id="btn-cursor"
+                  onclick="toggleCursorFeature()"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+               <span class="uwaw-features__item__icon">
+               <span class="ux4g-icon icon-cursor"> </span>
+               </span>
+               <span class="uwaw-features__item__name">Cursor</span>
+               <span
+                  class="tick-active uwaw-features__item__enabled reset-tick"
+                  id="tickIcon-cursor"
+                  style="display: none"
+                  >
+               </span>
+               </button>
+            </div>
+            <div
+               class="uwaw-features__item reset-feature"
+               id="featureItem-ht-dark"
+               >
+               <button
+                  id="dark-btn"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+                  <span class="uwaw-features__item__name">
+                     <span class="light_dark_icon">
+                        <input
+                           type="checkbox"
+                           class="light_mode uwaw-featugres__item__i"
+                           id="checkbox"
+                           />
+                        <label for="checkbox" class="checkbox-label">
+                           <i class="fas fa-moon-stars">
+                           <span class="ux4g-icon icon-moon"></span>
+                           </i>
+                           <i class="fas fa-sun">
+                           <span class="ux4g-icon icon-sun"></span>
+                           </i>
+                           <span class="ball"></span>
+                        </label>
+                     </span>
+                     <span class="uwaw-features__item__name">Light-Dark</span>
+                  </span>
+                  <span
+                     class="tick-active uwaw-features__item__enabled reset-tick"
+                     id="tickIcon-ht-dark"
+                     style="display: none; pointer-events: none"
+                     >
+                  </span>
+               </button>
+            </div>
+            <!-- Invert Colors Widget -->
+            <div class="uwaw-features__item reset-feature" id="featureItem-ic">
+               <button
+                  id="btn-invert"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+               <span class="uwaw-features__item__icon">
+               <span class="ux4g-icon icon-invert"> </span>
+               </span>
+               <span class="uwaw-features__item__name">Invert Colors</span>
+               <span
+                  class="tick-active uwaw-features__item__enabled reset-tick"
+                  id="tickIcon-ic"
+                  style="display: none"
+                  >
+               </span>
+               </button>
+            </div>
+         </div>
+      </div>
+      <!-- Reset Button -->
+   </div>
+   <div class="reset-panel">
+      <!-- copyright accessibility bar -->
+      <div class="copyrights-accessibility">
+         <button class="btn-reset-all" id="reset-all" onclick="resetAll()">
+         <span class="reset-icon"> </span>
+         <span class="reset-btn-text">Reset All Settings</span>
+         </button>
+         <a href="https://www.ux4g.gov.in" target="_blank" class="copyright-text" contenteditable="false" style="cursor: pointer;">
+         <span class="uwaw-features__item__name ux4g-copy ux4g-copyright">Created by</span>
+         <img src="https://www.ux4g.gov.in/assets/img/logo/ux4g-logo.svg" alt="logo" loading="lazy"/>
+         </a>
+      </div>
+   </div>
+</div>
+<button id="uw-widget-custom-trigger" class="uw-widget-custom-trigger position-relative" aria-label="Accessibility Widget" data-uw-trigger="true" aria-haspopup="dialog">
+<img src="data:image/svg+xml,%0A%3Csvg width='32' height='32' viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg clip-path='url(%23clip0_1_1506)'%3E%3Cpath d='M16 7C15.3078 7 14.6311 6.79473 14.0555 6.41015C13.4799 6.02556 13.0313 5.47894 12.7664 4.83939C12.5015 4.19985 12.4322 3.49612 12.5673 2.81719C12.7023 2.13825 13.0356 1.51461 13.5251 1.02513C14.0146 0.535644 14.6383 0.202301 15.3172 0.0672531C15.9961 -0.0677952 16.6999 0.00151652 17.3394 0.266423C17.9789 0.53133 18.5256 0.979934 18.9101 1.55551C19.2947 2.13108 19.5 2.80777 19.5 3.5C19.499 4.42796 19.1299 5.31762 18.4738 5.97378C17.8176 6.62994 16.928 6.99901 16 7Z' fill='white'/%3E%3Cpath d='M27 7.05L26.9719 7.0575L26.9456 7.06563C26.8831 7.08313 26.8206 7.10188 26.7581 7.12125C25.595 7.4625 19.95 9.05375 15.9731 9.05375C12.2775 9.05375 7.14313 7.67875 5.50063 7.21188C5.33716 7.14867 5.17022 7.09483 5.00063 7.05063C3.81313 6.73813 3.00063 7.94438 3.00063 9.04688C3.00063 10.1388 3.98188 10.6588 4.9725 11.0319V11.0494L10.9238 12.9081C11.5319 13.1413 11.6944 13.3794 11.7738 13.5856C12.0319 14.2475 11.8256 15.5581 11.7525 16.0156L11.39 18.8281L9.37813 29.84C9.37188 29.87 9.36625 29.9006 9.36125 29.9319L9.34688 30.0112C9.20188 31.0206 9.94313 32 11.3469 32C12.5719 32 13.1125 31.1544 13.3469 30.0037C13.5813 28.8531 15.0969 20.1556 15.9719 20.1556C16.8469 20.1556 18.6494 30.0037 18.6494 30.0037C18.8838 31.1544 19.4244 32 20.6494 32C22.0569 32 22.7981 31.0162 22.6494 30.0037C22.6363 29.9175 22.6206 29.8325 22.6019 29.75L20.5625 18.8294L20.2006 16.0169C19.9387 14.3788 20.1494 13.8375 20.2206 13.7106C20.2225 13.7076 20.2242 13.7045 20.2256 13.7013C20.2931 13.5763 20.6006 13.2963 21.3181 13.0269L26.8981 11.0763C26.9324 11.0671 26.9662 11.0563 26.9994 11.0438C27.9994 10.6688 28.9994 10.15 28.9994 9.04813C28.9994 7.94625 28.1875 6.73813 27 7.05Z' fill='white'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_1_1506'%3E%3Crect width='32' height='32' fill='white'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E%0A"/>
+<span>Accessibility Options</span>
+</button>
+
+    <script src="../../accesibilitycss/weights-v1.js"></script>
+<script>
+    document.getElementById('uw-widget-custom-trigger2').addEventListener('click', function () {
+        openMain();
+    });
+</script>
+    
+
+<!-- accessibility panel end-->
+
+    <script src="https://translation-plugin.bhashini.co.in/v2/website_translation_utility.js" data-pos-x="5" data-pos-y="10"> </script>
+</html>

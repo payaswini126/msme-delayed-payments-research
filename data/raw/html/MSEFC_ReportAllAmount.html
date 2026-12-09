@@ -1,0 +1,1670 @@
+
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="ctl00_Head1"><meta charset="UTF-8" /><title>
+	Delayed Payment Monitoring System 
+</title><meta content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" name="viewport" />
+    
+
+    <script src="../newbootstrap/jquery.min.js"></script>
+    <link href="../newbootstrap/bootstrap/css/bootstrap.css" rel="stylesheet" type="text/css" /><link href="../newbootstrap/ionicons.min.css" rel="stylesheet" /><link href="../newbootstrap/font-awesome.min.css" rel="stylesheet" /><link href="../newbootstrap/plugins/datatables/dataTables.bootstrap.css" rel="stylesheet" type="text/css" /><link href="../newbootstrap/dist/css/AdminLTE.css" rel="stylesheet" type="text/css" /><link href="../newbootstrap/dist/css/skins/_all-skins.min.css" rel="stylesheet" type="text/css" /><link href="../newbootstrap/bootstrap/css/style.css" rel="stylesheet" type="text/css" />
+    <style type="text/css">
+        .ajax__calendar_container
+        {
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body class="skin-black layout-top-nav">
+    <form name="aspnetForm" method="post" action="./MSEFC_ReportAllAmount.aspx" id="aspnetForm">
+<input type="hidden" name="__VIEWSTATE" id="__VIEWSTATE" value="cVtne16b9sISnBpYZKC6bVPJuOxEXwYJHQWrDRXru6TUbcTYzAUQJni9tf5unNH6nyxRp1P6Vvm29HkyAmOluL8uLC4Ps18RdT/elv3maqJI4MPYItcG165QXX688jtDwXoEDcglksdNUSKA2BZQL57rEm/Kpsx+mERE1CmEzctYFMJCiu37Rl1sNzk49aBczP7ysAl1dshH06vsAwUWCvxYQPO5GXWDoiQtPrhLFxaESayWF4B+wdqhoVKML91YabFscoP3b2Mjvy5zQULKLgUjkNyLWHZB8Ne/g8bbSEl+Yjli25YU9okAM+UkLszGxl1bC+Rtl1B853awjMuHNdqRPXdQGB6fmzwWxq0+6rO21boJb1+T60Em98C/OFbWENcBjxW2wSe9pBw5oj8b6WOiPrnItEtVuWpxmcnkYd7MtE9onkm4aoZJy39m1z0DAKCSd7RARHFXiJW6VP/hx+4hiV6ne0E54fQ2mNWoKukoMCZ8aD+r6BNGfK0BPUStLrJ8TwGwFeiIvxUYYcinkIQ3i5nstjaxuWli1lmhWHKwHFCL9w8clM73uixgxtjfTcPR1zvUB96odIuJ+cyuWtGA7l0Q+IHWN1sWc0F4RIrI/aQ8zyh5R6H2wm+c0e70ez1iKIwc2+Eess4Ywk3DXqX1VMCkHZjUUuRo6JCm3T0XmERaJUw0C3mQGLunuzZdZKYoTofaojmokOIg4f2ahihjOirMYdjbiYo2MnulnyzLB2IzMwuHYbmuINLOhcbL9249pErv1/sGE2pcLdCy0evQYZpXcoWu9erL64yaJI4kqq+MD5J9vZ4AjRMUStUhbx7RPzKXNIYol5WnML1xiJ5Mjqbz66sq7c7A74i2AT/J6gzpM9fM+WrPx6itW/digfz53m0nzM/BrRvWyNeUMQxfPejjMizAiKIh6wCjWpVhYg3PzXlnsz+SM1okFvLJozy8VeXW4Ax52R0D4BnkPFtOvMDnXKZSvObjgFcbYaoY9wm0CRl63lYpBMVGi6tALCl/zFC0h9DEeLG43PVVODYwHYauHfr1pmgxNUGkhIVU67y5xrqEGT2b/58CwLApXUaJpY39U/I3B1hJCTgbna5Km3AnFtwVDYMcjjtygnN6s8AsDANe9qm3UVYZ7slmePw8JcaMIcxNPtmWd14745Xv3n4nka64UiiBqA9vgsOOjeLoypixuTdvYc5sJDCbE7Csx+DfrA68l935aeZ7LPzEKVYX5M96rwVqs9Jer98CzoHYsG1yy+Bg25nt4frYPmjXjwFyxaH/m44MgHKthPUTsdOo4au+elM0iK8BJTVun+BsqCyZtWfa6chsNHoAVgTecpuUviVKvR+XZMftGHr1+Nru36wj9g2KLxz1MugOJYncnhD5/zPtvFtTIE8xUzJ5dTEDQihMASx1Vz9h9uG46zwTspKlQ3XW6Ji/NHMXm7El8e+UvaII4RK/0+UgmYCYvi+BQP1PsDc4H2Gj17JulFIKTTVTjK9FbXLw6eRt8XX4OSPusr+wg4n8ENKLRAFOm5FPCUn9mWNUmyn7hiOpxjVYJJtRoCl6nUYuj3AM4aZm1ng9995TwiRaYUc8TIAD1wXZMVGmiu60CMEwWUBBhbM4HtNTbeSTtsoM6Pj5ZQ9mFVJVBSjkEZWHwDLx5I2Exn+WWpqFoccu5nvecEHxdmAgoKoMmfnk7aF/4nuXrHIv/iuRF4K5Wvu4dWFirFTT2h2t+8XF6urRkjobSkq1UsFNEKi/GYSeVg4pgJZsT89aHGswNC4RmTWTSbQOxNBn3YYm5poxils1+R9YcLYW06RqDAoeZnJI7XQDyxpPpkkW48Alx5pVtv9idE4FGefTPq4yOdzzp82hMJOYq35dYMv+G2Mg+S1h1ntmfEsh86rBACeOfzYfgh+BNQeCNyf+I6IPsN+yFbkY6AMuvWhCE4ul4y+GubQIpyhZiokrBubD4YOLtIJxZRnyMK2dcUHrOMYxl6vclt7wjmNpUGx349TW4O/UOqnGPSrnWJIgZoQ/TozLfPOS5yW1zBB/xNv9m2ZiVqHL+dmOLr8kcBWBLfbGZbZwWvYeW4TJ1zB1TYK0sneQuUvausisp5s+YOcHZzVpPHr0vZcu6m1FOabFTwrLWTkg7dZXh/cWPSJXQO5Px5RlkhTBWewfnT0taVVALKbc9STiMJQWC2l8Ari9pNRo9S473VwH8dVKpRfmrVjOVBp3ppuEEmsujwXO4uqnXzDf9WVwvMvWB4VsOFRvFoSdAQ2NMY0xy4yirDxbQnufn/ebOWD/3VHXP+D2M0/GATI6UBAUh4/Pdh7l3NZOrnNpAGeKXn7SrbI73/fBw8h9xpOR+jCCTDD2fDaogabKhkHsyrVzKhUaw7/FDYmyLUJyDXBsweP8MBDIsf+Jl96Ou+Gz8G5ikqfLseh2Y4U4G4/3NhCtm70zJOcjLIpGcReWlby59UPGm8g7Jg30Z7YDLEvxJNvOGx9gKWvYg04u5apqhU2wcsMI/wkx2OvR/PdXxv5lddu9ydX3d5LbWobzv+D96S8LRz9Z/UXCZdohHuk2RN/S5jfcB80P1YPNszoPzYoc7S/fXHrnEnrAN/uMCYv/lkGESzn3mWef+vpCd/vdx/SwbU3jU5s41sSH8S+sOHiupcjQCLpANjNC7aosiUIWzwT0iz2PLzxwXumXFs6gNIcCOoPGmG/IoAxvxMbchokGOU+N0F7dMrpSRCsEyvX9kobEX/v+l6y8BTRLvDdOsr4UITbWxWN4t9Y+UzNN4uVewai72+eiq1yA2D+nETROUgU6HQQkUdjyEOoH7ehZca3E7wUz/jDb2DhmMFTpluuT1nNxM8eXJqPc39qprDyCuX2hrQFAd39c9Qcsk3vBPVmpb4mLE/LElDt8wARwxDfdERkyb8eit3EkgdX1ILo0C/3lh+jKTYMb/bPXKboGQuUoZwOdsGiEaOKRlxzt4lMBk6m65UG5sgxQu1ihzzTjUKFs2lDhR0xM+IWzilgwE+3jIVB59eBQoUNQ0dNX8lajFo8jQYlSzTMrauF2BuEmflHAUdQv65Fc27bmEqVSov81K6cPFFnAlB9E+SDpYn9ENHC4NJYrWA9emoLl1BRTFE9vxFh7Xdg6y90sonjaQIV+bzBAYHVnb2dgtr9+3WYgTdGaxMYzISmTfUbIyE6YLC59U7skfaRI0Ft7of+V/ixx7C8I1TBYG8pVMyMjklWitxd+Ed0yO+eyJk7b5qt6nDEdvDKKKQ57RiwtszmHPb66Cwg9ZptRhCwBaaTKQQFe+BPQuHwF03DYPC1uQvIiddmK0K54SgmFlkclHThEt8qLrRISnTnWJe6tx117HpkWUfVjam2Pz8TTqbEn668AinyY5hxV64OtnlSLTK8LFK8y6hPBj97Y9E3D46SVfF8KBy9B1cZkB+9NU2C6fL0It5th4T2FDkfYtjphq0Pl76d4Yydj4/hOa2oyxtc1Qoah6VsuxikIEbFXB9pdVkA3tD5g5+DbdTBruqCc7ZFvOqJZHwfRfP1hbqWCb+pmgj6Pi0IQZFqtbyek0lXxY4qOtWwrgX5cfEw77d+hI+TWu0EnWWOWb1YMHu59E998QInfqSBh1PFnstFFltWM2sxpj6j58pAhwJSYMf6JLCwWu2bewqlNJjTQ+9VYxVzHmEKPav7M0Tjkno9zZI8ZDlUNq5Yhp+i/5qhc3hNCt+oPBUfxyGgtnaVjBBXXPKDf/ytNOOVgNOcO3xw=" />
+
+
+<script src="/ScriptResource.axd?d=aGOdD8py3awJHl8Qs-WXQnPFVlN1vV_qHy-tnniRJlGvdEHqyKGVo0i9OCue7lrBVtv6XqfibtbTj_fhHjWkJ_ZexsSuiW5GTppGvV1EDj-CkOjwnuQkZoPktaDMYkdjv6ZVuP_2K1MNIZZ7GLIqsQ2&amp;t=49337fe8" type="text/javascript"></script>
+<input type="hidden" name="__VIEWSTATEGENERATOR" id="__VIEWSTATEGENERATOR" value="1E39723A" />
+<input type="hidden" name="__VIEWSTATEENCRYPTED" id="__VIEWSTATEENCRYPTED" value="" />
+<input type="hidden" name="__EVENTVALIDATION" id="__EVENTVALIDATION" value="POpTWKaZ3Wa+q0PzqhCQknwD71Lb5ZVGU4nXZ69U0w82qSb7M8d54UhV+GIEzcLoodjd68cLjyQFqG8hktKEp9c1QK73mO6xYZwe9DntHDKZB4pExx82vsrgxHBxmECS6YUxHw85+gQp7WeSuDUgULg4W8FqM3+aZvsinrSkHvUtt0fkS8ky1A==" />
+        
+        <div class="wrapper">
+            
+            
+            <div style="background-color: #449d44; padding: 5px; text-align: center">
+                <div class="row">
+                    <div class="col-sm-3 col-md-3 ">
+                        <img alt="logo" src="../images/LogoUser.png" width="180px" hspace="20" vspace="10" />
+                        <div class=" hidden-sm hidden-md hidden-lg">
+                            <div style="color: White; vertical-align: bottom">
+                                <font size="3">
+                                    <span id="ctl00_Label5" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">MSME <i>SAMADHAAN</i>- Delayed Payment Monitoring System</span>
+                                </font>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 col-md-6 col-xs-6 hidden-xs">
+                        <div style="color: White; vertical-align: bottom">
+                            <font size="5">
+                                <span id="ctl00_Label2" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Ministry of Micro Small and Medium Enterprises</span>
+                            </font>
+                            <br />
+                            <font size="3">
+                                <span id="ctl00_Label3" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">(Government of India)</span>
+                            </font>
+                            <br />
+                            <font size="5">
+                                <span id="ctl00_Label4" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">MSME <i>SAMADHAAN</i>- Delayed Payment Monitoring System</span>
+                            </font>
+                        </div>
+                    </div>
+                    <div class="col-sm-3 col-md-3 col-xs-3 hidden-xs">
+                        <img alt="MSME" src="../imgslider/swach-bharat.png" hspace="5" vspace="5" />
+                    </div>
+                </div>
+            </div>
+            <header class="main-header">   
+           
+        <nav class="navbar navbar-static-top">
+        
+          <div class="container">
+          
+            <div class="navbar-header">
+                 
+            
+              <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#navbar-collapse">
+                <i class="fa fa-bars"></i>
+              </button>
+            </div>
+            <!-- Collect the nav links, forms, and other content for toggling -->
+            <div class="collapse navbar-collapse pull-left" id="navbar-collapse">
+              <ul class="nav navbar-nav" >
+                
+                 
+                  
+
+                <li> 
+                <a>
+                <select name="ctl00$ddllaguage" id="ctl00_ddllaguage" class="btn btn-primary active form-control" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">
+	<option selected="selected" value="en-us" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">English</option>
+	<option value="hi-in" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">हिंदी</option>
+
+</select>
+                        </a> 
+                        </li>     
+                        
+                <li> <a href="MSEFC_MSMEEntValidation.aspx"   > 
+               <strong>
+            <span id="ctl00_Label1" class="btn btn-info active form-control" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Case Filing for Entrepreneur/MSE Units</span>  
+             </strong> 
+             </a></li>               
+                <li> <a href="MSEFC_Entrepreneur_status.aspx"  > 
+               <strong>
+            <span id="ctl00_lblstatus" class="btn btn-success active form-control" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Check Case Status</span>                 
+               
+              </strong> </a>
+              </li>
+
+           
+                   <li class="dropdown messages-menu">
+                    <a href="#" class="dropdown-toggle" data-toggle="dropdown">
+                    <b  class="btn btn-warning form-control" >
+                    <span id="ctl00_lblfactsheet" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Factsheets</span>&nbsp;&nbsp;<span class="caret"></span>
+                    </b>
+                    </a>
+                   <ul class="dropdown-menu"  role="menu">
+                        
+                       
+                        <li><a href="MSEFC_CategoryAmtAge_Rpt.aspx"><b><span id="ctl00_Label21" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Age-Category Amount Wise  Report</span> </b></a></li>
+
+                       <li><a href="MSEFC_GovtMutlRpt.aspx"><b><span id="ctl00_Label20" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Govt. Agency Mutual Settlement</span> </b><img alt="NEW" src="../Images/new.gif" /></a></li>
+                       <li><a href="MSEFC_StatePendingRpt.aspx"><b><span id="ctl00_Label17" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">State Pending Report</span> </b><img alt="NEW" src="../Images/new.gif" /></a></li>
+                       <li><a href="MSEFC_DistrictPendingRpt.aspx"><b><span id="ctl00_Label18" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">District Pending Report</span> </b></a></li>
+
+
+                <li><a href="MSEFC_PublicReport.aspx?BCat=1"><b><span id="ctl00_lblministry" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Central Ministry</span> </b></a></li>
+               <li><a href="MSEFC_PublicReport.aspx?BCat=2"><b><span id="ctl00_lbldept" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Central Department</span> </b></a></li>
+               <li><a href="MSEFC_PublicReport.aspx?BCat=3"><b><span id="ctl00_lblPSU" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Central PSU</span> </b></a></li>
+               <li><a href="MSEFC_PublicReport.aspx?BCat=4"><b><span id="ctl00_lblzone" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Railway Zones</span> </b></a></li>
+               <li><a href="MSEFC_PublicReport.aspx?BCat=5"><b><span id="ctl00_lbldivision" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Railway Divisions</span> </b></a></li>
+               <li><a href="MSEFC_PublicReport.aspx?BCat=6"><b><span id="ctl00_lblofc" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Ordnance Factories</span> </b></a></li>
+                <li><a href="MSEFC_PublicReport.aspx?BCat=7"><b><span id="ctl00_lblstate" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">State Govt.</span> </b></a></li>
+               <li><a href="MSEFC_StateWise_AgeRpt.aspx"><b><span id="ctl00_Label15" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Age-State Wise Pendency Report</span> </b></a></li>
+                <li><a href="MSEFC_ExcelReport.aspx"><b><span id="ctl00_Label6" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Support and Outreach Dashboard</span> </b></a></li>
+                 <li><a href="MSEFC_CategoryPendingAge.aspx"><b><span id="ctl00_Label7" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Age-Category Wise Pendency Report</span> </b></a></li>
+                 <li><a href="MSEFC_ExcelReport_DistrictAgeRpt.aspx"><b><span id="ctl00_Label8" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Age-District Wise Pendency Report</span> </b></a></li>  
+                  
+                  <li><a href="MSEFC_CPSETReDs_Status.aspx"><b><span id="ctl00_Label10" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">CPSEs Onboarded On TReDS Platform</span> </b></a></li>
+                  <li><a href="MSEFC_ReportAllAmount.aspx"><b><span id="ctl00_Label11" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">All Category Amount Report</span> </b></a></li>
+                <li><a href="MSEFC_StateRPTAmountDate.aspx"><b><span id="ctl00_Label16" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">FY State Wise Report</span> </b>
+               <li><a href="MSEFC_CouncilRPTAmountDate.aspx"><b><span id="ctl00_Label22" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">FY Council  Wise Report</span> </b>
+                    <li><a href="MSEFC_CouncilRPTCasesDate.aspx"><b><span id="ctl00_Label9" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">FY Council  Wise Cases Report</span> </b>
+                     <li><a href="MSEFC_ReportAllPendingAmount.aspx"><b><span id="ctl00_Label13" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Pending Amount Report</span> </b><img alt="NEW" src="../Images/new.gif" /></a></li>
+                    <li><a href="MSEFC_Welcome1.aspx"><b><span id="ctl00_Label19" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Dashboard Amount Report</span> </b></a></li>
+
+
+                 <li><a href="MSEFC_PublicGroupAmtRpt.aspx"><b><span id="ctl00_Label14" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">CPSEs Group Report with Amount</span> </b></a></li>
+                  <li><a href="MSEFC_PanReport.aspx"><b><span id="ctl00_Label12" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">PAN/GSTN Report</span> </b></a></li>
+                 </ul>
+                  </li>
+              </ul>
+                 
+            </div><!-- /.navbar-collapse -->
+            <!-- Navbar Right Menu -->
+              <div class="navbar-custom-menu">
+                <ul class="nav navbar-nav">
+                 
+                  <li class="dropdown messages-menu" >
+               
+                    <a style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);" href="OfficerLogin.aspx"  ><b><span id="ctl00_lblofficerlog">OFFICER LOGIN</span></b></a>
+                    
+                  </li>
+                  <li class="dropdown messages-menu">
+               
+                    <a href="MSEFC_Welcome.aspx"><img src="../images/iconhome.png" alt="Home" title="Home" class="iconhft"/></a>
+                    
+                  </li>
+                                   
+                  
+                </ul>
+              </div><!-- /.navbar-custom-menu -->
+          </div><!-- /.container-fluid -->
+        </nav>
+      </header>
+            <div>
+                
+    <div class="content-wrapper">
+        <div class="">
+            <div class="content-header">
+                <h1>
+                    
+                    Respondent Report
+                </h1>
+            </div>
+            <div class="content">
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="box box-primary">
+                            <div class="box-header">
+                                 <div style="float: left">
+                            <input type="submit" name="ctl00$ContentPlaceHolder1$btnDateWise" value="Category Date Wise Report" id="ctl00_ContentPlaceHolder1_btnDateWise" class="btn btn-primary" />
+                            </div>
+                                <div style="float: right">
+                                    <input type="submit" name="ctl00$ContentPlaceHolder1$Button1" value="Back" onclick="javascript:history.back(); return false;" id="ctl00_ContentPlaceHolder1_Button1" class="btn btn-primary" />
+                                </div>
+                                <br />
+                                <div style="text-align: center; font-weight: bold; font-size: 18px">
+                                    Ministry of Micro, Small & Medium Enterprises<br />
+                                    MSME SAMADHAAN – Delayed Payment Monitoring Portal – Respondent Category Report
+                                    <br />
+                                   <a href="https://samadhaan.msme.gov.in" target="_blank">https://samadhaan.msme.gov.in</a> Date of Report :-
+                                    09/12/2026 09:00 AM<br />
+                                    <u>Report Related to Respondent Category </u>
+                                    <hr />
+                                </div>
+                            </div>
+                            <div class="box-body">
+                                
+                                <div id="ctl00_ContentPlaceHolder1_Innerdiv">
+                                    <div id="ctl00_ContentPlaceHolder1_Panel1">
+	
+                                        <table id="example11" class="table table-bordered table-striped">
+                                            
+                                                    <thead style="font-weight: bold;">
+                                                        <tr>
+                                                            <td style="vertical-align: top" rowspan="4">
+                                                                S.No.
+                                                            </td>
+                                                            <td style="vertical-align: top" rowspan="4">
+                                                                Respondent Category
+                                                            </td>
+                                                            <td style="vertical-align: top" rowspan="2">
+                                                                Applications filed by MSEs
+                                                            </td>
+                                                            <td style="vertical-align: top" rowspan="2">
+                                                                Applications Reject by MSEFC Council
+                                                            </td>
+                                                            <td style="vertical-align: top" rowspan="2">
+                                                                Mutually Settled Applications
+                                                            </td>
+                                                            <td style="vertical-align: top" rowspan="2">
+                                                                
+                                                                Applications ready for Consideration by MSEFC Council
+                                                            </td>
+                                                            <td style="vertical-align: top" rowspan="2">
+                                                                Applications to be made actionable by council **
+                                                            </td>
+                                                            <td style="vertical-align: top; text-align: center" colspan="2">
+                                                                Cases
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td style="vertical-align: top;">
+                                                                Applications Disposed by MSEFC Council
+                                                            </td>
+                                                            <td style="vertical-align: top;">
+                                                                Applications Converted into Case by MSEFC Council Under various stages of hearing
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td style="vertical-align: top;color:#089308" rowspan="2">
+                                                                Amount Payable as per applications Filed (Rs. Crore)
+                                                            </td>
+                                                            <td style="vertical-align: top;color:#089308" rowspan="2">
+                                                                Rejected Amount (Rs. Crore)
+                                                            </td>
+                                                            <td style="vertical-align: top;color:#089308" rowspan="2">
+                                                                Amount Payable in Mutually Settled Applications (Rs. Crore)
+                                                            </td>
+                                                            <td style="vertical-align: top;color:#089308" rowspan="2">
+                                                                Amount involved in Applications ready for Consideration (Rs. Crore)
+                                                            </td>
+                                                            <td style="vertical-align: top;color:#089308" rowspan="2">
+                                                                Actionable Application Amount (Rs. Crore)
+                                                            </td>
+                                                            <td style="vertical-align: top;color:#089308">
+                                                                Amount Payable in Disposed Application (Rs. Crore)
+                                                                (original amount ask)
+                                                            </td>
+                                                            <td style="vertical-align: top;color:#089308" rowspan="2">
+                                                                Amount involved in Applications Converted into Case Under various stages of hearing
+                                                                (Rs. Crore)
+                                                            </td>
+                                                        </tr>
+                                                        <tr>
+                                                            <td style="vertical-align: top;color:Blue">
+                                                                Amount Settled By MSEFC Council (Rs. Crore)
+                                                            </td>
+                                                        </tr>
+                                                    </thead>
+                                                
+                                                    <tr>
+                                                        <td style="text-align: left">
+                                                            1
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                           
+                                                           <a style='text-decoration:none; color:#1109C6;' href='MSEFC_ReportAllAmount2.aspx?BuyerCat=5&Category=Central Ministries'>Central Ministries</a>
+                                                          
+                                                           
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                            1741
+                                                            <br />
+                                                            <span style="color:#089308;font-weight:bold">
+                                                            689.45
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            447
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            130.27
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            380
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            36.58
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            231
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            64.71
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            428
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            288.98
+                                                            </span>
+                                                            <br />
+                                                              <span style="color:Blue;font-weight:bold">
+                                                            86.31
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            255
+                                                            <br />
+                                                              <span style="color:#089308;font-weight:bold">
+                                                            168.91
+                                                            </span>
+                                                        </td>
+                                                    </tr>
+                                                
+                                                    <tr>
+                                                        <td style="text-align: left">
+                                                            2
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                           
+                                                           <a style='text-decoration:none; color:#1109C6;' href='MSEFC_ReportAllAmount2.aspx?BuyerCat=9&Category=Central Department'>Central Department</a>
+                                                          
+                                                           
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                            3206
+                                                            <br />
+                                                            <span style="color:#089308;font-weight:bold">
+                                                            1224.27
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            901
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            342.33
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            663
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            90.29
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            380
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            80.62
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            806
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            367.44
+                                                            </span>
+                                                            <br />
+                                                              <span style="color:Blue;font-weight:bold">
+                                                            174.79
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            456
+                                                            <br />
+                                                              <span style="color:#089308;font-weight:bold">
+                                                            343.58
+                                                            </span>
+                                                        </td>
+                                                    </tr>
+                                                
+                                                    <tr>
+                                                        <td style="text-align: left">
+                                                            3
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                           
+                                                           <a style='text-decoration:none; color:#1109C6;' href='MSEFC_ReportAllAmount2.aspx?BuyerCat=1&Category=Central PSU'>Central PSU</a>
+                                                          
+                                                           
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                            7904
+                                                            <br />
+                                                            <span style="color:#089308;font-weight:bold">
+                                                            5979.77
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            1765
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            1178.47
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            1826
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            688.74
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            711
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            375.64
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            2327
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            2108.97
+                                                            </span>
+                                                            <br />
+                                                              <span style="color:Blue;font-weight:bold">
+                                                            1188.80
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            1275
+                                                            <br />
+                                                              <span style="color:#089308;font-weight:bold">
+                                                            1627.95
+                                                            </span>
+                                                        </td>
+                                                    </tr>
+                                                
+                                                    <tr>
+                                                        <td style="text-align: left">
+                                                            4
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                           
+                                                           <a style='text-decoration:none; color:#1109C6;' href='MSEFC_ReportAllAmount2.aspx?BuyerCat=10&Category=Railway Zone'>Railway Zone</a>
+                                                          
+                                                           
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                            1166
+                                                            <br />
+                                                            <span style="color:#089308;font-weight:bold">
+                                                            246.92
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            264
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            32.06
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            230
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            63.57
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            149
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            24.64
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            317
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            61.37
+                                                            </span>
+                                                            <br />
+                                                              <span style="color:Blue;font-weight:bold">
+                                                            42.09
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            206
+                                                            <br />
+                                                              <span style="color:#089308;font-weight:bold">
+                                                            65.29
+                                                            </span>
+                                                        </td>
+                                                    </tr>
+                                                
+                                                    <tr>
+                                                        <td style="text-align: left">
+                                                            5
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                           
+                                                           <a style='text-decoration:none; color:#1109C6;' href='MSEFC_ReportAllAmount2.aspx?BuyerCat=11&Category=Railway Division'>Railway Division</a>
+                                                          
+                                                           
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                            1078
+                                                            <br />
+                                                            <span style="color:#089308;font-weight:bold">
+                                                            265.52
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            263
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            66.29
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            179
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            22.92
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            146
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            47.30
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            302
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            71.61
+                                                            </span>
+                                                            <br />
+                                                              <span style="color:Blue;font-weight:bold">
+                                                            44.21
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            188
+                                                            <br />
+                                                              <span style="color:#089308;font-weight:bold">
+                                                            57.39
+                                                            </span>
+                                                        </td>
+                                                    </tr>
+                                                
+                                                    <tr>
+                                                        <td style="text-align: left">
+                                                            6
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                           
+                                                           <a style='text-decoration:none; color:#1109C6;' href='MSEFC_ReportAllAmount2.aspx?BuyerCat=12&Category=Ordnance Factory'>Ordnance Factory</a>
+                                                          
+                                                           
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                            297
+                                                            <br />
+                                                            <span style="color:#089308;font-weight:bold">
+                                                            118.02
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            60
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            15.03
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            43
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            26.53
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            30
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            4.96
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            104
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            57.75
+                                                            </span>
+                                                            <br />
+                                                              <span style="color:Blue;font-weight:bold">
+                                                            49.93
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            60
+                                                            <br />
+                                                              <span style="color:#089308;font-weight:bold">
+                                                            13.75
+                                                            </span>
+                                                        </td>
+                                                    </tr>
+                                                
+                                                    <tr>
+                                                        <td style="text-align: left">
+                                                            7
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                           
+                                                           <a style='text-decoration:none; color:#1109C6;' href='MSEFC_ReportAllAmount2.aspx?BuyerCat=15&Category=Statutory Bodies'>Statutory Bodies</a>
+                                                          
+                                                           
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                            4
+                                                            <br />
+                                                            <span style="color:#089308;font-weight:bold">
+                                                            1.54
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            1
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.04
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                            <br />
+                                                              <span style="color:Blue;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            3
+                                                            <br />
+                                                              <span style="color:#089308;font-weight:bold">
+                                                            1.49
+                                                            </span>
+                                                        </td>
+                                                    </tr>
+                                                
+                                                    <tr>
+                                                        <td style="text-align: left">
+                                                            8
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                           
+                                                           <a style='text-decoration:none; color:#1109C6;' href='MSEFC_ReportAllAmount2.aspx?BuyerCat=3&Category=State Govt.'>State Govt.</a>
+                                                          
+                                                           
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                            13111
+                                                            <br />
+                                                            <span style="color:#089308;font-weight:bold">
+                                                            7258.47
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            4005
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            1909.19
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            1251
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            231.07
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            1632
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            591.89
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            3827
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            2453.84
+                                                            </span>
+                                                            <br />
+                                                              <span style="color:Blue;font-weight:bold">
+                                                            1150.70
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            2396
+                                                            <br />
+                                                              <span style="color:#089308;font-weight:bold">
+                                                            2072.48
+                                                            </span>
+                                                        </td>
+                                                    </tr>
+                                                
+                                                    <tr>
+                                                        <td style="text-align: left">
+                                                            9
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                           
+                                                           State PSU
+                                                          
+                                                           
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                            4290
+                                                            <br />
+                                                            <span style="color:#089308;font-weight:bold">
+                                                            3154.44
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            1010
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            619.87
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            411
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            77.21
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            441
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            171.69
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            1368
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            921.05
+                                                            </span>
+                                                            <br />
+                                                              <span style="color:Blue;font-weight:bold">
+                                                            376.20
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            1060
+                                                            <br />
+                                                              <span style="color:#089308;font-weight:bold">
+                                                            1364.62
+                                                            </span>
+                                                        </td>
+                                                    </tr>
+                                                
+                                                    <tr>
+                                                        <td style="text-align: left">
+                                                            10
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                           
+                                                           MSME Unit
+                                                          
+                                                           
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                            20867
+                                                            <br />
+                                                            <span style="color:#089308;font-weight:bold">
+                                                            3395.15
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            7155
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            1290.62
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            1892
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            211.32
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            2477
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            250.10
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            5418
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            892.43
+                                                            </span>
+                                                            <br />
+                                                              <span style="color:Blue;font-weight:bold">
+                                                            628.58
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            3925
+                                                            <br />
+                                                              <span style="color:#089308;font-weight:bold">
+                                                            750.69
+                                                            </span>
+                                                        </td>
+                                                    </tr>
+                                                
+                                                    <tr>
+                                                        <td style="text-align: left">
+                                                            11
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                           
+                                                           Individual
+                                                          
+                                                           
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                            11503
+                                                            <br />
+                                                            <span style="color:#089308;font-weight:bold">
+                                                            1060.09
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            4165
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            273.55
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            855
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            120.50
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            1578
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            185.82
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            2701
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            236.88
+                                                            </span>
+                                                            <br />
+                                                              <span style="color:Blue;font-weight:bold">
+                                                            128.28
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            2204
+                                                            <br />
+                                                              <span style="color:#089308;font-weight:bold">
+                                                            243.34
+                                                            </span>
+                                                        </td>
+                                                    </tr>
+                                                
+                                                    <tr>
+                                                        <td style="text-align: left">
+                                                            12
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                           
+                                                           Proprietorship
+                                                          
+                                                           
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                            67006
+                                                            <br />
+                                                            <span style="color:#089308;font-weight:bold">
+                                                            5103.36
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            22648
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            1802.45
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            3832
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            219.28
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            11576
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            814.92
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            15152
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            1173.62
+                                                            </span>
+                                                            <br />
+                                                              <span style="color:Blue;font-weight:bold">
+                                                            746.54
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            13798
+                                                            <br />
+                                                              <span style="color:#089308;font-weight:bold">
+                                                            1093.09
+                                                            </span>
+                                                        </td>
+                                                    </tr>
+                                                
+                                                    <tr>
+                                                        <td style="text-align: left">
+                                                            13
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                           
+                                                           Other
+                                                          
+                                                           
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            
+                                                            124719
+                                                            <br />
+                                                            <span style="color:#089308;font-weight:bold">
+                                                            26747.29
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            39816
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            7920.59
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            12678
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            1230.41
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            13611
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            2805.24
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            0
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            0.00
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            32852
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            7982.01
+                                                            </span>
+                                                            <br />
+                                                              <span style="color:Blue;font-weight:bold">
+                                                            4697.79
+                                                            </span>
+                                                        </td>
+                                                        <td style="text-align: left">
+                                                            25762
+                                                            <br />
+                                                              <span style="color:#089308;font-weight:bold">
+                                                            6809.03
+                                                            </span>
+                                                        </td>
+                                                    </tr>
+                                                
+                                            <tbody style="font-weight: bold; text-align: left">
+                                                <tr>
+                                                    <td>
+                                                    </td>
+                                                    <td>
+                                                        <strong>Grand Total</strong>
+                                                    </td>
+                                                    <td>
+                                                        <strong>
+                                                            <span id="ctl00_ContentPlaceHolder1_lbltotal">256892</span>
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            <span id="ctl00_ContentPlaceHolder1_lblTotalAmt">55244.29</span>
+                                                            </span>
+                                                        </strong>
+                                                    </td>
+                                                    <td>
+                                                        <strong>
+                                                            <span id="ctl00_ContentPlaceHolder1_lblreject">82500</span>
+                                                            <br />
+                                                              <span style="color:#089308;font-weight:bold">
+                                                            <span id="ctl00_ContentPlaceHolder1_lblrejectAmt">15580.76</span>
+                                                            </span>
+                                                        </strong>
+                                                    </td>
+                                                    <td>
+                                                        <strong>
+                                                            <span id="ctl00_ContentPlaceHolder1_lblSettle">24240</span>
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            <span id="ctl00_ContentPlaceHolder1_lblMutualAmt">3018.42</span>***
+                                                            </span>
+                                                        </strong>
+                                                    </td>
+                                                    <td>
+                                                        <strong>
+                                                            <span id="ctl00_ContentPlaceHolder1_lblvisible">32962</span>
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            <span id="ctl00_ContentPlaceHolder1_lblvisibleAmt">5417.53</span>
+                                                            </span>
+                                                        </strong>
+                                                    </td>
+                                                    <td>
+                                                        <strong>
+                                                            <span id="ctl00_ContentPlaceHolder1_lblpending">0</span>
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            <span id="ctl00_ContentPlaceHolder1_lblpendingAmt">0.00</span>
+                                                            </span>
+                                                        </strong>
+                                                    </td>
+                                                    <td>
+                                                        <strong>
+                                                            <span id="ctl00_ContentPlaceHolder1_lbldispose">65602</span>
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            <span id="ctl00_ContentPlaceHolder1_lbldisposePayableAmt">16615.95</span>
+                                                            </span>
+                                                            <br />
+                                                             <span style="color:Blue;font-weight:bold">
+                                                            <span id="ctl00_ContentPlaceHolder1_lbldisposeSettleAmt">9314.22</span>
+                                                            </span>
+                                                        </strong>
+                                                    </td>
+                                                    <td>
+                                                        <strong>
+                                                            <span id="ctl00_ContentPlaceHolder1_lblapprove">51588</span>
+                                                            <br />
+                                                             <span style="color:#089308;font-weight:bold">
+                                                            <span id="ctl00_ContentPlaceHolder1_lblapproveAmt">14611.61</span>
+                                                            </span>
+                                                        </strong>
+                                                    </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                    
+</div>
+                                    
+                                     <div style="font-weight:bold">
+                                   *** Total Mutually  settled applications are 24240. Out of this, 22651 MSEs have reported 
+                                   the mutually settled amount.  This amounts to 2382.49 (Rs. Crore). 
+                                   These 22651 MSEs have initially asked for 2756.08 (Rs. Crore) in their applications.
+                                    </div>
+                                    <br />
+                                    <div style="font-weight:bold">
+                                    **15 days not passed yet after filling application. Application is actionable (convert application to case or reject the application) by MSEFC Council only after 15 days of filling application.
+                                    </div>
+                                    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+            </div>
+            <footer class="wrapper footer-wrapper" style="background-color: #449d44; text-align: center; color: #fff">
+         <div class="wrapper bottom-wrapper" style="background-color:white; text-align: center; width:100%"> 
+          
+            <ul class="footer-nav" style="background-color:#ffffff; font-weight:bold; text-align: center; ">
+                
+                <li><a href="MSEFC_Welcome.aspx"><span id="ctl00_lblhome">Home</span></a></li>
+                
+                 <li><a href="../../WriteReadData/DocumentFile/MSMED2006act.pdf">The MSME Act, 2006 (Dealing with Delayed Payment)</a></li>
+               
+                            
+                 <li>  <a href="FAQ.aspx"><span id="ctl00_lblFAQ">FAQ</span></a></li>
+                <li>  <a href="OrderDocument.aspx"><span id="ctl00_lbljudgement">Hon'ble supreme court judgement related to delayed payment</span></a><img alt="NEW" src="../Images/new.gif" /></li>
+               <li>  <a href="CouncilAddress.aspx"><span id="ctl00_lblcounciladd">MSEFC Council Address</span> <img alt="NEW" src="../Images/new.gif" /></a></li>
+		      <li><a href="ContactUs.aspx"><span id="ctl00_lblcontact">Contact Us</span><img alt="NEW" src="../Images/new.gif" /> </a></li>                 
+  
+            </ul>
+
+            </div>
+            
+                
+                    <div class="bottom-right">
+
+  <br />
+                  
+                     <a href="https://twitter.com/minmsme?original_referer=http%3A%2F%2Fmsme.gov.in%2FWeb%2FPortal%2FSocialMedia.aspx&profile_id=2595957175&tw_i=539287566780874752&tw_p=embeddedtimeline&tw_w=483558219873144833" target="_blank" rel="noopener noreferrer">
+            
+                 <img src="../images/icontwitternew.png" alt="twitter" title="Twitter" class="iconhft"/></a>
+                    
+                 
+                  
+                       <a href="https://www.facebook.com/minmsme" target="_blank" rel="noopener noreferrer">
+              
+                <img src="../images/iconfacebooknew.png" alt="Facebook" title="Facebook" class="iconhft"/></a>
+                    
+                 <br />
+                        <div class="container">
+                         <div style="font-size: 15px; text-align: justify; line-height: 20px">
+                                            <span style="color: White"><b>Disclaimer : </b>“The language translation service available on this portal/website is enabled by AI-based solutions to enhance accessibility and is under continuous improvement. The content is machine-generated and may contain errors.”</span>
+                                        </div>
+                            </div>
+                
+                  <br />
+  <span id="ctl00_lblfooter1" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Website Content Managed by Ministry of Micro Small and Medium Enterprises</span>
+<br />
+ <span class="1"></span><a style="color:#fff" href="http://home.nic.in/" target="_blank" rel="noopener noreferrer"> 
+ <span id="ctl00_lblfooter2" style="text-shadow: 2px 4px 3px rgba(0,0,0,0.3);">Designed, Developed and Hosted by National Informatics Centre(NIC)</span>
+ </a>.
+ 
+                    
+                    </div>
+
+               
+
+             
+              </footer>
+        </div>
+        
+        <!-- Bootstrap 3.3.2 JS -->
+        <script src="../newbootstrap/bootstrap/js/bootstrap.min.js" type="text/javascript"></script>
+        <!-- DATA TABES SCRIPT -->
+        <script src="../newbootstrap/plugins/datatables/jquery.dataTables.min.js" type="text/javascript"></script>
+        <script src="../newbootstrap/plugins/datatables/dataTables.bootstrap.min.js" type="text/javascript"></script>
+        <!-- SlimScroll -->
+        <script src="../newbootstrap/plugins/slimScroll/jquery.slimscroll.min.js" type="text/javascript"></script>
+        <!-- FastClick -->
+        <script src='../newbootstrap/plugins/fastclick/fastclick.min.js'></script>
+        <!-- AdminLTE App -->
+        <script src="../newbootstrap/dist/js/app.min.js" type="text/javascript"></script>
+        <!-- AdminLTE for demo purposes -->
+        <script src="../newbootstrap/dist/js/demo.js" type="text/javascript"></script>
+        <!-- page script -->
+        <script type="text/javascript">
+
+            $(document).ready(function () {
+                $('#example1').DataTable({
+                    "lengthMenu": [[50, 100, -1], [50, 100, "All"]]
+                });
+            });
+            //        $(function () {
+            //            $("#example1").dataTable();
+            //            $('#example2').dataTable({
+            //                "bPaginate": true,
+            //                "bLengthChange": false,
+            //                "bFilter": false,
+            //                "bSort": true,
+            //                "bInfo": true,
+            //                "bAutoWidth": false
+            //            });
+            //        });
+        </script>
+        <script type="text/javascript">
+            $(function () {
+
+                $('#example2').dataTable({
+                    "bPaginate": false,
+                    "bLengthChange": false,
+                    "bFilter": false,
+                    "bSort": true,
+                    "bInfo": true,
+                    "bAutoWidth": false
+                });
+            });
+    </script>
+         
+    
+    <link rel="stylesheet" href="../../accesibilitycss/accesibility-style-v2.1.css"/>
+    <link href="../../accesibilitycss/open-dyslexic.css" rel="stylesheet"/>
+
+    </form>
+</body>
+
+    <!-- accessibility panel -->
+
+<div
+   class="uwaw uw-light-theme gradient-head uwaw-initial paid_widget"
+   id="uw-main"
+   >
+   <div class="relative second-panel">
+      <h3>Accessibility options by UX4G</h3>
+      <div class="uwaw-close" onclick="closeMain()"></div>
+   </div>
+   <div class="uwaw-body">
+      <div class="h-scroll">
+         <div class="uwaw-features">
+            <div class="uwaw-features__item reset-feature" id="featureItem_sp">
+               <button
+                  id="speak"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+               <span class="uwaw-features__item__icon">
+               <span class="ux4g-icon icon-speaker"> </span>
+               </span>
+               <span class="uwaw-features__item__name">Text To Speech</span>
+               <span
+                  class="tick-active uwaw-features__item__enabled reset-tick"
+                  id="tickIcon_sp"
+                  style="display: none"
+                  >
+               </span>
+               </button>
+            </div>
+            <div class="uwaw-features__item reset-feature" id="featureItem">
+               <button
+                  id="btn-s9"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+                  <span class="uwaw-features__item__icon">
+                  <span class="ux4g-icon icon-bigger-text"> </span> </span
+                     ><span class="uwaw-features__item__name">Bigger Text</span>
+                  <div
+                     class="uwaw-features__item__steps reset-steps"
+                     id="featureSteps"
+                     >
+                     <!-- Steps span tags will be dynamically added here -->
+                  </div>
+                  <span
+                     class="tick-active uwaw-features__item__enabled reset-tick"
+                     id="tickIcon"
+                     style="display: none"
+                     >
+                  </span>
+               </button>
+            </div>
+            <div class="uwaw-features__item reset-feature" id="featureItem-st">
+               <button
+                  id="btn-small-text"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+                  <span class="uwaw-features__item__icon">
+                  <span class="ux4g-icon icon-small-text"> </span> </span
+                     ><span class="uwaw-features__item__name">Small Text</span>
+                  <div
+                     class="uwaw-features__item__steps reset-steps"
+                     id="featureSteps-st"
+                     >
+                     <!-- Steps span tags will be dynamically added here -->
+                  </div>
+                  <span
+                     class="tick-active uwaw-features__item__enabled reset-tick"
+                     id="tickIcon-st"
+                     style="display: none"
+                     >
+                  </span>
+               </button>
+            </div>
+            <div class="uwaw-features__item reset-feature" id="featureItem-lh">
+               <button
+                  id="btn-s12"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+                  <span class="uwaw-features__item__icon">
+                  <span class="ux4g-icon icon-line-hight"> </span>
+                  </span>
+                  <span class="uwaw-features__item__name">Line Height</span>
+                  <div class="uwaw-features__item__steps reset-steps" id="featureSteps-lh">
+                     <!-- Steps span tags will be dynamically added here -->
+                  </div>
+                  <span
+                     class="tick-active uwaw-features__item__enabled reset-tick"
+                     id="tickIcon-lh"
+                     style="display: none"
+                     >
+                  </span>
+               </button>
+            </div>
+            <div class="uwaw-features__item reset-feature" id="featureItem-ht">
+               <button
+                  id="btn-s10"
+                  onclick="highlightLinks()"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+               <span class="uwaw-features__item__icon">
+               <span class="ux4g-icon icon-highlight-links"> </span>
+               </span>
+               <span class="uwaw-features__item__name">Highlight Links</span>
+               <span
+                  class="tick-active uwaw-features__item__enabled reset-tick"
+                  id="tickIcon-ht"
+                  style="display: none"
+                  >
+               </span>
+               </button>
+            </div>
+            <div class="uwaw-features__item reset-feature" id="featureItem-ts">
+               <button
+                  id="btn-s13"
+                  onclick="increaseAndReset()"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+                  <span class="uwaw-features__item__icon">
+                  <span class="ux4g-icon icon-text-spacing"> </span>
+                  </span>
+                  <span class="uwaw-features__item__name">Text Spacing</span>
+                  <div class="uwaw-features__item__steps reset-steps" id="featureSteps-ts">
+                     <!-- Steps span tags will be dynamically added here -->
+                  </div>
+                  <span
+                     class="tick-active uwaw-features__item__enabled reset-tick"
+                     id="tickIcon-ts"
+                     style="display: none"
+                     >
+                  </span>
+               </button>
+            </div>
+            <div class="uwaw-features__item reset-feature" id="featureItem-df">
+               <button
+                  id="btn-df"
+                  onclick="toggleFontFeature()"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+               <span class="uwaw-features__item__icon">
+               <span class="ux4g-icon icon-dyslexia-font"> </span>
+               </span>
+               <span class="uwaw-features__item__name">Dyslexia Friendly</span>
+               <span
+                  class="tick-active uwaw-features__item__enabled reset-tick"
+                  id="tickIcon-df"
+                  style="display: none"
+                  >
+               </span>
+               </button>
+            </div>
+            <div class="uwaw-features__item reset-feature" id="featureItem-hi">
+               <button
+                  id="btn-s11"
+                  onclick="toggleImages()"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+               <span class="uwaw-features__item__icon">
+               <span class="ux4g-icon icon-hide-images"> </span>
+               </span>
+               <span class="uwaw-features__item__name">Hide Images</span>
+               <span
+                  class="tick-active uwaw-features__item__enabled reset-tick"
+                  id="tickIcon-hi"
+                  style="display: none"
+                  >
+               </span>
+               </button>
+            </div>
+            <div
+               class="uwaw-features__item reset-feature"
+               id="featureItem-Cursor"
+               >
+               <button
+                  id="btn-cursor"
+                  onclick="toggleCursorFeature()"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+               <span class="uwaw-features__item__icon">
+               <span class="ux4g-icon icon-cursor"> </span>
+               </span>
+               <span class="uwaw-features__item__name">Cursor</span>
+               <span
+                  class="tick-active uwaw-features__item__enabled reset-tick"
+                  id="tickIcon-cursor"
+                  style="display: none"
+                  >
+               </span>
+               </button>
+            </div>
+            <div
+               class="uwaw-features__item reset-feature"
+               id="featureItem-ht-dark"
+               >
+               <button
+                  id="dark-btn"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+                  <span class="uwaw-features__item__name">
+                     <span class="light_dark_icon">
+                        <input
+                           type="checkbox"
+                           class="light_mode uwaw-featugres__item__i"
+                           id="checkbox"
+                           />
+                        <label for="checkbox" class="checkbox-label">
+                           <i class="fas fa-moon-stars">
+                           <span class="ux4g-icon icon-moon"></span>
+                           </i>
+                           <i class="fas fa-sun">
+                           <span class="ux4g-icon icon-sun"></span>
+                           </i>
+                           <span class="ball"></span>
+                        </label>
+                     </span>
+                     <span class="uwaw-features__item__name">Light-Dark</span>
+                  </span>
+                  <span
+                     class="tick-active uwaw-features__item__enabled reset-tick"
+                     id="tickIcon-ht-dark"
+                     style="display: none; pointer-events: none"
+                     >
+                  </span>
+               </button>
+            </div>
+            <!-- Invert Colors Widget -->
+            <div class="uwaw-features__item reset-feature" id="featureItem-ic">
+               <button
+                  id="btn-invert"
+                  class="uwaw-features__item__i"
+                  data-uw-reader-content="Enable the UserWay screen reader"
+                  aria-label="Enable the UserWay screen reader"
+                  aria-pressed="false"
+                  >
+               <span class="uwaw-features__item__icon">
+               <span class="ux4g-icon icon-invert"> </span>
+               </span>
+               <span class="uwaw-features__item__name">Invert Colors</span>
+               <span
+                  class="tick-active uwaw-features__item__enabled reset-tick"
+                  id="tickIcon-ic"
+                  style="display: none"
+                  >
+               </span>
+               </button>
+            </div>
+         </div>
+      </div>
+      <!-- Reset Button -->
+   </div>
+   <div class="reset-panel">
+      <!-- copyright accessibility bar -->
+      <div class="copyrights-accessibility">
+         <button class="btn-reset-all" id="reset-all" onclick="resetAll()">
+         <span class="reset-icon"> </span>
+         <span class="reset-btn-text">Reset All Settings</span>
+         </button>
+         <a href="https://www.ux4g.gov.in" target="_blank" class="copyright-text" contenteditable="false" style="cursor: pointer;">
+         <span class="uwaw-features__item__name ux4g-copy ux4g-copyright">Created by</span>
+         <img src="https://www.ux4g.gov.in/assets/img/logo/ux4g-logo.svg" alt="logo" loading="lazy"/>
+         </a>
+      </div>
+   </div>
+</div>
+<button id="uw-widget-custom-trigger" class="uw-widget-custom-trigger position-relative" aria-label="Accessibility Widget" data-uw-trigger="true" aria-haspopup="dialog">
+<img src="data:image/svg+xml,%0A%3Csvg width='32' height='32' viewBox='0 0 32 32' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cg clip-path='url(%23clip0_1_1506)'%3E%3Cpath d='M16 7C15.3078 7 14.6311 6.79473 14.0555 6.41015C13.4799 6.02556 13.0313 5.47894 12.7664 4.83939C12.5015 4.19985 12.4322 3.49612 12.5673 2.81719C12.7023 2.13825 13.0356 1.51461 13.5251 1.02513C14.0146 0.535644 14.6383 0.202301 15.3172 0.0672531C15.9961 -0.0677952 16.6999 0.00151652 17.3394 0.266423C17.9789 0.53133 18.5256 0.979934 18.9101 1.55551C19.2947 2.13108 19.5 2.80777 19.5 3.5C19.499 4.42796 19.1299 5.31762 18.4738 5.97378C17.8176 6.62994 16.928 6.99901 16 7Z' fill='white'/%3E%3Cpath d='M27 7.05L26.9719 7.0575L26.9456 7.06563C26.8831 7.08313 26.8206 7.10188 26.7581 7.12125C25.595 7.4625 19.95 9.05375 15.9731 9.05375C12.2775 9.05375 7.14313 7.67875 5.50063 7.21188C5.33716 7.14867 5.17022 7.09483 5.00063 7.05063C3.81313 6.73813 3.00063 7.94438 3.00063 9.04688C3.00063 10.1388 3.98188 10.6588 4.9725 11.0319V11.0494L10.9238 12.9081C11.5319 13.1413 11.6944 13.3794 11.7738 13.5856C12.0319 14.2475 11.8256 15.5581 11.7525 16.0156L11.39 18.8281L9.37813 29.84C9.37188 29.87 9.36625 29.9006 9.36125 29.9319L9.34688 30.0112C9.20188 31.0206 9.94313 32 11.3469 32C12.5719 32 13.1125 31.1544 13.3469 30.0037C13.5813 28.8531 15.0969 20.1556 15.9719 20.1556C16.8469 20.1556 18.6494 30.0037 18.6494 30.0037C18.8838 31.1544 19.4244 32 20.6494 32C22.0569 32 22.7981 31.0162 22.6494 30.0037C22.6363 29.9175 22.6206 29.8325 22.6019 29.75L20.5625 18.8294L20.2006 16.0169C19.9387 14.3788 20.1494 13.8375 20.2206 13.7106C20.2225 13.7076 20.2242 13.7045 20.2256 13.7013C20.2931 13.5763 20.6006 13.2963 21.3181 13.0269L26.8981 11.0763C26.9324 11.0671 26.9662 11.0563 26.9994 11.0438C27.9994 10.6688 28.9994 10.15 28.9994 9.04813C28.9994 7.94625 28.1875 6.73813 27 7.05Z' fill='white'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_1_1506'%3E%3Crect width='32' height='32' fill='white'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E%0A"/>
+<span>Accessibility Options</span>
+</button>
+
+    <script src="../../accesibilitycss/weights-v1.js"></script>
+<script>
+    document.getElementById('uw-widget-custom-trigger2').addEventListener('click', function () {
+        openMain();
+    });
+</script>
+    
+
+<!-- accessibility panel end-->
+
+    <script src="https://translation-plugin.bhashini.co.in/v2/website_translation_utility.js" data-pos-x="5" data-pos-y="10"> </script>
+</html>

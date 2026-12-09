@@ -1,0 +1,66 @@
+[
+  {
+    "page": "MSEFC_Welcome",
+    "description": "Headline counters (applications, cases, amounts)",
+    "url": "https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_Welcome.aspx",
+    "bytes": 89882,
+    "sha256": "ad44622a2b5dc0d996b74cb05c89aca2c0d74897d1610034966cc3bde6dbe2fe",
+    "fetched_at": "2026-12-09 (IST)"
+  },
+  {
+    "page": "MSEFC_StatePendingRpt",
+    "description": "State-wise filed vs pending applications and cases",
+    "url": "https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_StatePendingRpt.aspx",
+    "bytes": 154657,
+    "sha256": "46a16dd2ccdf6b4df40fbc04ad710238219adac5b385d169a8c5a4c165235549",
+    "fetched_at": "2026-12-09 (IST)"
+  },
+  {
+    "page": "MSEFC_StateWise_AgeRpt",
+    "description": "State-wise disposal, settlement and pendency age",
+    "url": "https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_StateWise_AgeRpt.aspx",
+    "bytes": 289729,
+    "sha256": "aaafb574bf82a1fd5dfdb2316c4a06892d03162647928f69ffb39085ff996fb9",
+    "fetched_at": "2026-12-09 (IST)"
+  },
+  {
+    "page": "MSEFC_ReportAllAmount",
+    "description": "Outcome by buyer (respondent) category",
+    "url": "https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_ReportAllAmount.aspx",
+    "bytes": 118008,
+    "sha256": "0be285a86479e5bd1f578335a754b948f28df7e9668af5dd241c006b351dfcdc",
+    "fetched_at": "2026-12-09 (IST)"
+  },
+  {
+    "page": "MSEFC_CategoryAmtAge_Rpt",
+    "description": "Government buyer categories: disposal and settlement",
+    "url": "https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_CategoryAmtAge_Rpt.aspx",
+    "bytes": 103255,
+    "sha256": "d6a28f34880229b10a648ee59b3dba0f1269a9b6b9377450675c20ae26cd4e28",
+    "fetched_at": "2026-12-09 (IST)"
+  },
+  {
+    "page": "MSEFC_PublicGroupAmtRpt",
+    "description": "Central PSU dues grouped by administrative ministry",
+    "url": "https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_PublicGroupAmtRpt.aspx",
+    "bytes": 211146,
+    "sha256": "9a167cf26088b3c2d2c65f765684a05d9869957c18d9f5606a1a83f8408c1a00",
+    "fetched_at": "2026-12-09 (IST)"
+  },
+  {
+    "page": "MSEFC_GovtMutlRpt",
+    "description": "Mutual settlements by government agencies",
+    "url": "https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_GovtMutlRpt.aspx",
+    "bytes": 53734,
+    "sha256": "b5b269d803e9b99ebef47b279ddc8514b71c613df97787b41ab319210d0e4df0",
+    "fetched_at": "2026-12-09 (IST)"
+  },
+  {
+    "page": "MSEFC_CPSETReDs_Status",
+    "description": "CPSEs onboarded on TReDS platforms (with dates)",
+    "url": "https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_CPSETReDs_Status.aspx",
+    "bytes": 569427,
+    "sha256": "aa35d3e5b61fb921ef74ba30c0a7833959f3caca9565e90ae91bfc587fac1ea4",
+    "fetched_at": "2026-12-09 (IST)"
+  }
+]
