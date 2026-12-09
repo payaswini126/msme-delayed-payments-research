@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<!-- seo:start -->
+<title>Full Report: Delayed Payments to India's Micro & Small Suppliers</title>
+<meta name="description" content="Methodology, data, findings, limitations and 7 recommendations from the MSME Samadhaan delayed-payment data (snapshot 9 Dec 2026)." />
+<link rel="canonical" href="https://msme-delayed-payments-research.vercel.app/report/" />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="author" content="Payaswini N" />
+<meta name="theme-color" content="#F6F5F1" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+<link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Paid Late, Paid Less" />
+<meta property="og:locale" content="en_IN" />
+<meta property="og:title" content="Full Report: Delayed Payments to India's Micro & Small Suppliers" />
+<meta property="og:description" content="Methodology, data, findings, limitations and 7 recommendations from the MSME Samadhaan delayed-payment data (snapshot 9 Dec 2026)." />
+<meta property="og:url" content="https://msme-delayed-payments-research.vercel.app/report/" />
+<meta property="og:image" content="https://msme-delayed-payments-research.vercel.app/og-image.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Paid Late, Paid Less: research on delayed payments to India's micro and small suppliers" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Full Report: Delayed Payments to India's Micro & Small Suppliers" />
+<meta name="twitter:description" content="Methodology, data, findings, limitations and 7 recommendations from the MSME Samadhaan delayed-payment data (snapshot 9 Dec 2026)." />
+<meta name="twitter:image" content="https://msme-delayed-payments-research.vercel.app/og-image.png" />
+<meta name="twitter:image:alt" content="Paid Late, Paid Less: research on delayed payments to India's micro and small suppliers" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://msme-delayed-payments-research.vercel.app/#website", "name": "Paid Late, Paid Less", "url": "https://msme-delayed-payments-research.vercel.app/", "inLanguage": "en", "author": {"@type": "Person", "name": "Payaswini N", "url": "https://payaswini-portfolio-seven.vercel.app/", "sameAs": ["https://github.com/payaswini126"]}}, {"@type": "CreativeWork", "name": "Full Report: Delayed Payments to India's Micro & Small Suppliers", "headline": "Full Report: Delayed Payments to India's Micro & Small Suppliers", "url": "https://msme-delayed-payments-research.vercel.app/report/", "description": "Methodology, data, findings, limitations and 7 recommendations from the MSME Samadhaan delayed-payment data (snapshot 9 Dec 2026).", "inLanguage": "en", "genre": "Researcher report", "datePublished": "2026-12-09", "keywords": "MSME delayed payments, MSME Samadhaan, MSEFC, TReDS, Section 43B(h), India, research report", "image": "https://msme-delayed-payments-research.vercel.app/og-image.png", "sameAs": ["https://github.com/payaswini126/msme-delayed-payments-research"], "author": {"@type": "Person", "name": "Payaswini N", "url": "https://payaswini-portfolio-seven.vercel.app/", "sameAs": ["https://github.com/payaswini126"]}, "publisher": {"@type": "Person", "name": "Payaswini N", "url": "https://payaswini-portfolio-seven.vercel.app/", "sameAs": ["https://github.com/payaswini126"]}, "isBasedOn": "https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_Welcome.aspx"}]}</script>
+<!-- seo:end -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/assets/style.css" />
+<script>document.documentElement.classList.add('js')</script>
+
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" id="nav" aria-label="Main">
+  <a class="brand" href="/"><span>R-007</span>Paid Late</a>
+  <a class="l" href="/#findings">Findings</a><a class="l" href="/#states">States</a><a class="l" href="/#method">Method</a><a class="l" href="/#recs">Fixes</a>
+  <a class="cta" href="/report/">Full report</a>
+</nav>
+<main id="main" class="doc">
+<p class="eyebrow mono"><span>Research report · R-007</span></p><h1>Paid Late, Paid Less: Delayed Payments to India's Micro &amp; Small Suppliers</h1>
+<p><strong>A research report on the MSME Samadhaan delayed-payment data</strong><br />
+Author: Payaswini N · Data snapshot: 9 December 2026 (IST) · Version 1.0</p>
+<blockquote>
+<p>Problem source: Razorpay <strong>Fix My Itch</strong>, B2B Services, <em>"Why can't SMEs negotiate favorable payment terms with large buyers?"</em> (Itch Score 82.8, the highest-scoring sample problem on the page): https://razorpay.com/m/fix-my-itch/</p>
+</blockquote>
+<hr />
+<h2>1. Executive summary</h2>
+<p>Indian law already caps payment terms to micro and small enterprises (MSEs) at <strong>45 days</strong> and charges late buyers <strong>three times the RBI Bank Rate</strong>, compounded monthly (MSMED Act 2006, s.15–16). This study asks why suppliers still cannot get paid on fair terms, using the government's own complaint data.</p>
+<p>Five findings:</p>
+<ol>
+<li><strong>Only about 1 rupee in 6 that suppliers claim comes back through the system.</strong> MSEs have filed <strong>2,56,892</strong> delayed-payment applications worth <strong>₹55,244 crore</strong>. Councils decided cases covering ₹16,616 crore of claims and awarded <strong>₹9,314 crore</strong>, which is <strong>56 paise for every rupee claimed</strong> in a decided case and 17% of everything ever claimed.</li>
+<li><strong>₹20,029 crore is still stuck.</strong> 84,550 applications and cases (36% of all money claimed) are unresolved. That includes <strong>32,962 applications (₹5,418 crore) that no council has even opened, every one of them over a year old</strong>. Pendency fell only 6.8% (by count) since the 30 July 2026 figure given in Parliament (90,756 cases, ₹21,030 crore).</li>
+<li><strong>The money owed piles up with interest.</strong> At today's statutory rate (18.75% a year, 20.45% effective), the pending ₹20,029 crore builds up about <strong>₹4,096 crore a year</strong> in interest that suppliers are owed but cannot collect.</li>
+<li><strong>Government buyers owe big tickets and pay back the least.</strong> The average claim against a government or PSU buyer is <strong>₹57.7 lakh</strong>, against ₹16.2 lakh for private buyers. Yet decided cases against them return <strong>49%</strong> of the claim, against <strong>60%</strong> for private buyers. Central Ministries return just <strong>30%</strong>.</li>
+<li><strong>The outcome depends on the state you are in.</strong> Five states (UP, Delhi, Maharashtra, Gujarat, West Bengal) hold <strong>58%</strong> of pending money. A KMeans clustering of the 21 states with 1,000+ filings finds a <strong>"Backlogged" group of 7 states</strong> where 76% of claimed money is still pending and only 6.5% of applications were ever decided. <strong>Karnataka</strong> sits at the other end: only 3.9% of its ₹2,484 crore in claims is pending, and it recovers 94%.</li>
+</ol>
+<p><strong>What this means:</strong> small suppliers have little power to push for better terms, and it is not because no rule exists. Enforcing the rule is slow, uncertain and different in every state, so a supplier who complains risks losing the buyer for, on average, half the money a year or more later. The recommendations (section 7) focus on making enforcement automatic: putting the 45-day clock on invoices, publishing a buyer payment-days score, and setting service levels for each state council.</p>
+<hr />
+<h2>2. Research questions</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Question</th>
+<th>Section</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RQ1</td>
+<td>How big is the delayed-payment problem that reaches the formal system, and where does the money end up?</td>
+<td>5.1</td>
+</tr>
+<tr>
+<td>RQ2</td>
+<td>How much of a claim does a supplier actually get back, and how long does it take?</td>
+<td>5.1, 5.2</td>
+</tr>
+<tr>
+<td>RQ3</td>
+<td>Do government and PSU buyers behave differently from private buyers?</td>
+<td>5.3</td>
+</tr>
+<tr>
+<td>RQ4</td>
+<td>How much does the outcome depend on the state council?</td>
+<td>5.4</td>
+</tr>
+<tr>
+<td>RQ5</td>
+<td>Are the newer tools (TReDS, s.43B(h), the ODR portal) changing the picture?</td>
+<td>5.5</td>
+</tr>
+</tbody>
+</table>
+<h2>3. Background: the rules already on paper</h2>
+<table>
+<thead>
+<tr>
+<th>Mechanism</th>
+<th>What it does</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MSMED Act 2006, s.15</td>
+<td>Buyer must pay an MSE supplier within the agreed period, <strong>at most 45 days</strong> after accepting the goods or services (15 days if there is no agreement)</td>
+<td>MSMED Act; Samadhaan portal</td>
+</tr>
+<tr>
+<td>MSMED Act, s.16</td>
+<td>Late payment costs <strong>compound interest at 3× the RBI Bank Rate</strong> with monthly rests</td>
+<td>MSMED Act</td>
+</tr>
+<tr>
+<td>MSMED Act, s.18–19</td>
+<td>State <strong>MSE Facilitation Councils (MSEFCs)</strong> settle disputes by conciliation or arbitration <strong>within 90 days</strong>. A buyer who appeals must first deposit 75% of the award</td>
+<td>MSMED Act</td>
+</tr>
+<tr>
+<td>MSME Samadhaan (2017)</td>
+<td>Online filing and public monitoring of delayed-payment applications</td>
+<td>Ministry of MSME</td>
+</tr>
+<tr>
+<td>TReDS mandate (S.O. 4845(E), 7 Nov 2024)</td>
+<td>Companies with turnover above ₹250 crore and all CPSEs must join TReDS invoice-discounting platforms by 31 Mar 2025</td>
+<td>Gazette of India</td>
+</tr>
+<tr>
+<td>Income Tax s.43B(h) (from FY 2023-24)</td>
+<td>A buyer cannot deduct a payment to an MSE as an expense until the year it is actually paid, if it is paid after the s.15 deadline</td>
+<td>CBDT Circular 1/2024</td>
+</tr>
+<tr>
+<td>MSME ODR portal (launched 27 Jun 2025)</td>
+<td>Online negotiation, conciliation and arbitration. Since 15 Oct 2025 all new applications are filed here, not on Samadhaan</td>
+<td>PIB; Lok Sabha USQ 3028</td>
+</tr>
+</tbody>
+</table>
+<h2>4. Methodology</h2>
+<p><strong>Design.</strong> A descriptive and comparative study of administrative data, using a point-in-time snapshot of every public report on the MSME Samadhaan portal, plus a review of documents on the policy tools above.</p>
+<p><strong>Data collection.</strong> <code>src/fetch_samadhaan.py</code> downloads 8 public report pages from <code>samadhaan.msme.gov.in</code> (no login, no API key). The raw HTML for 9 Dec 2026 is committed in <code>data/raw/html/</code>, with SHA-256 hashes in <code>data/raw/manifest.json</code>, so every number in this report can be checked again.</p>
+<p><strong>Processing.</strong> <code>src/parse_samadhaan.py</code> turns each report into tidy CSVs. Samadhaan prints a count and an amount in the same cell, and a decided cell holds three numbers (count, amount claimed, amount awarded). The parser splits every cell and stops with an error if the number of values is not what it expects.</p>
+<table>
+<thead>
+<tr>
+<th>Clean table</th>
+<th>Rows</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>state_summary.csv</code></td>
+<td>36 states/UTs + total</td>
+<td>filed, never viewed, in hearing, decided (claimed and awarded), age buckets</td>
+</tr>
+<tr>
+<td><code>buyer_category.csv</code></td>
+<td>13 buyer types + total</td>
+<td>rejected, mutually settled, decided, in hearing, never viewed</td>
+</tr>
+<tr>
+<td><code>cpse_by_ministry.csv</code></td>
+<td>31 ministries + total</td>
+<td>CPSE dues grouped by administrative ministry</td>
+</tr>
+<tr>
+<td><code>cpse_treds.csv</code></td>
+<td>360 registrations (200 CPSEs)</td>
+<td>TReDS platform and onboarding date</td>
+</tr>
+<tr>
+<td><code>headline.json</code></td>
+<td>1</td>
+<td>national counters on the portal front page</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Metrics.</strong>
+- <em>Recovery rate</em> = amount awarded ÷ amount claimed, in applications the council decided.
+- <em>Pending share</em> = (never viewed + in hearing) amount ÷ amount filed.
+- <em>Decided share</em> = decided applications ÷ applications filed.
+- <em>Statutory interest</em> = pending amount × ((1 + 3 × 6.25% / 12)^12 − 1), using the RBI Bank Rate of 6.25% set on 4 Dec 2026.</p>
+<p><strong>Analysis.</strong> Pandas for the ratios. For states, scikit-learn <strong>KMeans (k = 3, 50 restarts, standardised features)</strong> on pending share, never-viewed share, recovery rate and decided share, run only on the 21 states with at least 1,000 filings so that small samples do not distort the groups. A Spearman correlation tests whether busier states have worse backlogs. The same results are rebuilt in SQL (<code>sql/queries.sql</code>, run on DuckDB and portable to MySQL 8) as a check.</p>
+<p><strong>Validation.</strong> State totals add up to the "Grand Total" row of each report (filed, ₹55,244.26 crore vs ₹55,244.29 crore in the buyer report, a rounding gap of ₹0.03 crore). The headline pendency matches the Lok Sabha answer of 6 Aug 2026 to within 7%, and the gap is explained by four months of disposals.</p>
+<h2>5. Findings</h2>
+<h3>5.1 The claims funnel (RQ1, RQ2)</h3>
+<table>
+<thead>
+<tr>
+<th>Outcome</th>
+<th style="text-align: right;">Applications</th>
+<th style="text-align: right;">Share</th>
+<th style="text-align: right;">₹ crore</th>
+<th style="text-align: right;">Share of ₹</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rejected by council</td>
+<td style="text-align: right;">82,500</td>
+<td style="text-align: right;">32.1%</td>
+<td style="text-align: right;">15,581</td>
+<td style="text-align: right;">28.2%</td>
+</tr>
+<tr>
+<td>Settled between the parties</td>
+<td style="text-align: right;">24,240</td>
+<td style="text-align: right;">9.4%</td>
+<td style="text-align: right;">3,018</td>
+<td style="text-align: right;">5.5%</td>
+</tr>
+<tr>
+<td>Decided by council</td>
+<td style="text-align: right;">65,602</td>
+<td style="text-align: right;">25.5%</td>
+<td style="text-align: right;">16,616</td>
+<td style="text-align: right;">30.1%</td>
+</tr>
+<tr>
+<td>Still in hearing</td>
+<td style="text-align: right;">51,588</td>
+<td style="text-align: right;">20.1%</td>
+<td style="text-align: right;">14,612</td>
+<td style="text-align: right;">26.4%</td>
+</tr>
+<tr>
+<td>Never viewed (all 1 yr+)</td>
+<td style="text-align: right;">32,962</td>
+<td style="text-align: right;">12.8%</td>
+<td style="text-align: right;">5,418</td>
+<td style="text-align: right;">9.8%</td>
+</tr>
+<tr>
+<td><strong>Total filed</strong></td>
+<td style="text-align: right;"><strong>2,56,892</strong></td>
+<td style="text-align: right;"></td>
+<td style="text-align: right;"><strong>55,244</strong></td>
+<td style="text-align: right;"></td>
+</tr>
+</tbody>
+</table>
+<p><img loading="lazy" width="1350" height="660" alt="Claims funnel" src="/charts/01_claims_funnel.png" /></p>
+<ul>
+<li>The average claim is <strong>₹21.5 lakh</strong>, which is often months of revenue for a micro unit.</li>
+<li>In decided cases suppliers were awarded <strong>₹9,314 crore of ₹16,616 crore claimed (56 paise per rupee)</strong>. Awards can include s.16 interest, so the share of the <em>principal</em> recovered may be even lower.</li>
+<li><strong>Every single</strong> application still waiting to be viewed is more than a year old (the age buckets from 0 to 365 days are all zero), even though the Act sets a 90-day limit for a decision.</li>
+<li>Nearly a third of applications are rejected, mostly for reasons the portal does not publish (see Limitations). That points to a gap in how suppliers are guided at filing.</li>
+</ul>
+<h3>5.2 Time is the hidden cost (RQ2)</h3>
+<p>The pending ₹20,029 crore is money suppliers have already earned. Under s.16 it should grow at 18.75% a year (20.45% effective), which is about <strong>₹4,096 crore a year</strong>. That interest only helps if it is ever collected. For a supplier, the realistic choice is between a 56-paise outcome a year or more from now and simply accepting the buyer's terms, so most never file. The 2.57 lakh applications are therefore likely to be a small fraction of all late payments (see Limitations).</p>
+<h3>5.3 Government vs private buyers (RQ3)</h3>
+<table>
+<thead>
+<tr>
+<th>Buyer type</th>
+<th style="text-align: right;">Applications</th>
+<th style="text-align: right;">Avg claim</th>
+<th style="text-align: right;">Recovery in decided cases</th>
+<th style="text-align: right;">Rejected</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Government / PSU</td>
+<td style="text-align: right;">32,797</td>
+<td style="text-align: right;">₹57.7 lakh</td>
+<td style="text-align: right;">49.2%</td>
+<td style="text-align: right;">26.6%</td>
+</tr>
+<tr>
+<td>Private / other</td>
+<td style="text-align: right;">2,24,095</td>
+<td style="text-align: right;">₹16.2 lakh</td>
+<td style="text-align: right;">60.3%</td>
+<td style="text-align: right;">32.9%</td>
+</tr>
+</tbody>
+</table>
+<p><img loading="lazy" width="1350" height="660" alt="Recovery by buyer type" src="/charts/03_recovery_by_buyer.png" /></p>
+<ul>
+<li>Government and PSU buyers make up 13% of applications but <strong>34% of the money</strong> claimed (in ₹ terms).</li>
+<li><strong>Central Ministries (30%)</strong>, <strong>State PSUs (41%)</strong> and <strong>State Governments (47%)</strong> have the lowest recovery. State PSUs also have the highest pending share (48.7%).</li>
+<li>Within CPSEs, the PSUs of two ministries, <strong>Communications (25.2%) and Petroleum &amp; Natural Gas (19.2%), account for 44% of all CPSE claims</strong>. Heavy Industries PSUs return only <strong>20%</strong> in decided cases.</li>
+</ul>
+<h3>5.4 Your state decides your outcome (RQ4)</h3>
+<table>
+<thead>
+<tr>
+<th>Cluster (KMeans)</th>
+<th style="text-align: right;">States</th>
+<th style="text-align: right;">Pending share</th>
+<th style="text-align: right;">Never-viewed share</th>
+<th style="text-align: right;">Decided share</th>
+<th style="text-align: right;">Recovery</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Backlogged</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">75.8%</td>
+<td style="text-align: right;">56.4%</td>
+<td style="text-align: right;">6.5%</td>
+<td style="text-align: right;">81.9%</td>
+</tr>
+<tr>
+<td>Steady deciders</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">30.8%</td>
+<td style="text-align: right;">9.7%</td>
+<td style="text-align: right;">29.3%</td>
+<td style="text-align: right;">48.1%</td>
+</tr>
+<tr>
+<td>High recovery</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">26.6%</td>
+<td style="text-align: right;">10.7%</td>
+<td style="text-align: right;">19.5%</td>
+<td style="text-align: right;">91.1%</td>
+</tr>
+</tbody>
+</table>
+<p><img loading="lazy" width="1350" height="660" alt="States" src="/charts/02_states_pending.png" /></p>
+<ul>
+<li><strong>Backlogged:</strong> Uttar Pradesh, Andhra Pradesh, Madhya Pradesh, Jharkhand, Odisha, Uttarakhand, Himachal Pradesh. In Himachal Pradesh <strong>92%</strong> of applications have never been viewed. UP alone holds <strong>₹3,185 crore</strong> pending, the most of any state.</li>
+<li><strong>Steady deciders</strong> (Delhi, Maharashtra, Gujarat, Tamil Nadu, Punjab, West Bengal, Telangana, Kerala, Assam) decide many cases but award less than half of what is claimed.</li>
+<li><strong>High recovery</strong> (Karnataka, Haryana, Rajasthan, Chhattisgarh, Chandigarh) filter cases early and award close to the full claim to those that reach a decision. <strong>Karnataka</strong> has 13,900 applications, only 3.9% of the money still pending, and 94% recovery.</li>
+<li>Volume does not explain the backlog: Spearman ρ between filings and pending share is <strong>−0.30</strong>, so busier states actually tend to be <em>less</em> backlogged. Capacity and process matter more than demand.</li>
+</ul>
+<h3>5.5 Are the new tools working? (RQ5)</h3>
+<ul>
+<li><strong>TReDS:</strong> 200 CPSEs hold 360 platform registrations, but <strong>68% joined by 2019</strong>, and only 7 have joined since the 2025 deadline. Most of the CPSE group was already on TReDS before the mandate, so the 2024 notice mainly targets private companies above ₹250 crore, which this dataset does not cover. Being <em>registered</em> on TReDS is also not the same as actually <em>uploading invoices</em> there.</li>
+<li><strong>s.43B(h):</strong> a tax penalty that applies only when the buyer's books show the delay. Its effect cannot be seen in Samadhaan data and needs MCA MSME Form-1 data (see Recommendations).</li>
+<li><strong>ODR portal:</strong> since 15 Oct 2025 new applications go to the ODR portal, which publishes no public dashboard yet. The old Samadhaan backlog is shrinking slowly (−6.8% in four months).</li>
+</ul>
+<h2>6. Limitations</h2>
+<ol>
+<li><strong>Selection bias:</strong> these are only disputes that suppliers chose to file. Most late payments never reach a council, so the totals are a lower bound.</li>
+<li><strong>Snapshot data:</strong> one day's cumulative figures. Without filing and decision dates we cannot measure time-to-decision directly. The age buckets apply only to applications that have not been viewed.</li>
+<li><strong>Award vs principal:</strong> "amount settled" may include s.16 interest (some states show over 100% recovery, e.g. Chhattisgarh at 111%), so recovery of principal is uncertain. Awards are not the same as money actually received, because enforcement after an award is not reported.</li>
+<li><strong>Missing reasons:</strong> rejection reasons and the industries of suppliers or buyers are not published. "Other" (49% of claims) is a mixed bucket that includes private companies.</li>
+<li><strong>No ODR data:</strong> filings after 15 Oct 2025 are not visible here.</li>
+<li><strong>Clustering:</strong> k = 3 is a choice made for interpretability on 21 states. The groups describe patterns and do not rank the councils.</li>
+<li><strong>No synthetic data</strong> is used anywhere. The interest calculator on the website is a formula applied to amounts the user enters, not data.</li>
+</ol>
+<h2>7. Recommendations</h2>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Recommendation</th>
+<th>For</th>
+<th>Evidence</th>
+<th>Measure of success</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1</td>
+<td><strong>Put the 45-day clock on the invoice.</strong> Use the GST e-invoice acceptance date to flag MSE invoices unpaid after 45 days, and alert both parties automatically</td>
+<td>Ministry of MSME, GSTN</td>
+<td>32,962 applications were never viewed; suppliers carry the whole burden of filing</td>
+<td>Share of MSE invoices paid within 45 days</td>
+</tr>
+<tr>
+<td>R2</td>
+<td><strong>Publish a buyer payment-days score</strong> for listed companies and CPSEs, built from MSME Form-1 and TReDS data</td>
+<td>MCA, SEBI, DPE</td>
+<td>Government buyers: ₹57.7 lakh average claim, 49% recovery</td>
+<td>Median days-to-pay among the top 500 buyers</td>
+</tr>
+<tr>
+<td>R3</td>
+<td><strong>Service levels for state councils</strong>: publish median days-to-decision and clear the 1 yr+ backlog first in the 7 backlogged states</td>
+<td>State MSEFCs, Ministry of MSME</td>
+<td>76% of claimed money pending in that group; Karnataka shows it can be done</td>
+<td>Never-viewed applications → 0</td>
+</tr>
+<tr>
+<td>R4</td>
+<td><strong>Pay from escrow for government and PSU dues:</strong> an award against a ministry or PSU is paid from a central escrow and recovered from that department's budget</td>
+<td>Ministry of Finance, DPE</td>
+<td>Central Ministries return 30% of claims</td>
+<td>Recovery rate for government buyers ≥ 80%</td>
+</tr>
+<tr>
+<td>R5</td>
+<td><strong>Make TReDS use count, not registration:</strong> report invoices accepted on TReDS per buyer</td>
+<td>RBI, TReDS platforms</td>
+<td>68% of CPSEs registered by 2019, but delays persist</td>
+<td>Share of eligible invoices discounted</td>
+</tr>
+<tr>
+<td>R6</td>
+<td><strong>Guide suppliers at filing:</strong> a pre-check in the ODR portal (Udyam status, proof of acceptance, s.15 dates) to reduce the 32% rejection rate</td>
+<td>Ministry of MSME</td>
+<td>82,500 rejected applications</td>
+<td>Rejection rate &lt; 15%</td>
+</tr>
+<tr>
+<td>R7</td>
+<td><strong>Product opportunity</strong> (for the Fix My Itch founder audience): a receivables co-pilot for MSEs that tracks the 45-day clock, sends s.16 interest notices and offers TReDS discounting in one click</td>
+<td>Fintechs</td>
+<td>₹20,029 crore pending; ₹4,096 crore/yr in uncollected interest</td>
+<td>Days sales outstanding (DSO) of MSE users</td>
+</tr>
+</tbody>
+</table>
+<h2>8. Sources</h2>
+<ol>
+<li>Razorpay, <em>Fix My Itch</em>, B2B Services: "Why can't SMEs negotiate favorable payment terms with large buyers?" (Itch 82.8). https://razorpay.com/m/fix-my-itch/</li>
+<li>Ministry of MSME, <em>MSME Samadhaan: Delayed Payment Monitoring System</em>, public reports (accessed 9 Dec 2026). https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_Welcome.aspx</li>
+<li>Lok Sabha Unstarred Question No. 3028, <em>Pendency on MSME Samadhaan Portal</em>, answered 6 Aug 2026. https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3028_5me0s9.pdf</li>
+<li>The Micro, Small and Medium Enterprises Development Act, 2006, ss.15–24. https://www.indiacode.nic.in/handle/123456789/2013</li>
+<li>Ministry of MSME, S.O. 4845(E), 7 Nov 2024 (TReDS onboarding, turnover &gt; ₹250 crore). https://gazettetracker.com/g/CG-DL-E-07112024-258523</li>
+<li>CBDT Circular No. 1/2024, explaining the Finance Act 2023 (s.43B(h)). https://www.incometaxindia.gov.in/w/circular-no.-1/2024-circular-explaining-the-provisions-of-the-finance-act-2023</li>
+<li>PIB, MSME Day 2025 and launch of the ODR portal, 26 Jun 2025. https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2139800</li>
+<li>RBI, Monetary Policy Statement, 4 Dec 2026 (Bank Rate 6.25%). https://www.rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=64116</li>
+<li>LegalUp, <em>The MSME ODR portal: filing a delayed-payment reference</em> (filing only on ODR since 15 Oct 2025), Nov 2026. https://legalup.in/insights/msme-odr-portal-delayed-payment-reference</li>
+</ol>
+<p><a class="btn dark" href="/">← Back to the visual summary</a> <a class="btn" href="https://github.com/payaswini126/msme-delayed-payments-research">Code &amp; data on GitHub</a></p>
+</main>
+<footer><div class="wrap row">
+  <p style="margin:0">Research by <a href="https://payaswini-portfolio-seven.vercel.app/">Payaswini N</a> · Data: Ministry of MSME, <a href="https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_Welcome.aspx">MSME Samadhaan</a> (public, snapshot 9 Dec 2026)</p>
+  <p class="mono" style="margin:0"><a href="https://github.com/payaswini126/msme-delayed-payments-research">Source on GitHub</a> · <a href="/report/">Full report</a> · Problem via <a href="https://razorpay.com/m/fix-my-itch/">Razorpay Fix My Itch</a></p>
+</div></footer>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/motion@11.11.13/dist/motion.js" defer></script>
+<script src="/assets/app.js" defer></script>
+</body></html>

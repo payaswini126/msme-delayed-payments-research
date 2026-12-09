@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+$head
+</head>
+<body>
+$nav
+<main id="main">
+<header class="hero" id="top">
+  <div class="blob" style="width:520px;height:520px;background:var(--lilac);opacity:.45;right:-140px;top:-120px" aria-hidden="true"></div>
+  <div class="blob" style="width:300px;height:300px;background:var(--lime);opacity:.55;left:-90px;bottom:-60px" aria-hidden="true"></div>
+  <canvas id="field" aria-hidden="true"></canvas>
+  <div class="hud tl" aria-hidden="true">Research report No.007 · 2026 edition<br />Snapshot 09.12.2026 IST · 37 state councils<br />Lat 28.61°N · Lon 77.21°E · Udyog Bhawan</div>
+  <div class="hud tr" aria-hidden="true">Directions:<br />1. Move to stir the backlog<br />2. Drag to fling invoices loose<br />3. Scroll to read the evidence<br /><span id="freed">Invoices freed: 0</span></div>
+  <div class="sticker s1" aria-hidden="true"><small>Still stuck</small>₹$pending_cr cr</div>
+  <div class="sticker s2" aria-hidden="true"><small>Recovered</small>$paise paise / ₹1</div>
+  <div class="sticker s3" aria-hidden="true"><small>The law says</small>Pay in 45 days</div>
+  <div class="wrap">
+    <p class="eyebrow mono rise"><span>Researcher</span>·<span>Fix My Itch B2B #1</span></p>
+    <h1 class="rise">Paid late, paid <em class="serif">less.</em></h1>
+    <p class="lede rise">Indian law says big buyers must pay small suppliers within <b>45 days</b>. I analysed every public report on the government's delayed-payment portal to find out what happens when they don't: <b>$filed claims, ₹$claimed crore</b>, and only <b>$paise paise back</b> for each rupee claimed in a decided case.</p>
+    <div class="pills rise"><a class="btn dark" href="#findings">See the findings ↓</a><a class="btn lime" href="/report/">Read the full report</a><a class="btn" href="$repo">Code &amp; data</a></div>
+  </div>
+  <div class="scrollcue mono" aria-hidden="true"><i></i>Scroll to continue</div>
+</header>
+
+<div class="marquee" aria-label="Key numbers">
+  <div class="track">
+    <span><b>₹$claimed cr</b> claimed by micro &amp; small suppliers</span><span><b>$pending_n</b> applications &amp; cases unresolved</span><span><b>$never_n</b> never opened by a council, all over 1 year old</span><span><b>$paise paise</b> awarded per ₹1 claimed</span><span><b>₹$interest cr / yr</b> of statutory interest piling up</span><span><b>$top5%</b> of stuck money sits in 5 states</span>
+    <span aria-hidden="true"><b>₹$claimed cr</b> claimed by micro &amp; small suppliers</span><span aria-hidden="true"><b>$pending_n</b> applications &amp; cases unresolved</span><span aria-hidden="true"><b>$never_n</b> never opened by a council, all over 1 year old</span><span aria-hidden="true"><b>$paise paise</b> awarded per ₹1 claimed</span><span aria-hidden="true"><b>₹$interest cr / yr</b> of statutory interest piling up</span><span aria-hidden="true"><b>$top5%</b> of stuck money sits in 5 states</span>
+  </div>
+</div>
+
+<section id="findings">
+  <div class="wrap">
+    <p class="eyebrow mono"><span>01</span>Executive summary</p>
+    <h2 class="wipe">Small suppliers have the law on their side, but <em class="serif">no leverage.</em></h2>
+    <p class="intro rise">Razorpay's Fix My Itch asks: <i>"Why can't SMEs negotiate favorable payment terms with large buyers?"</i> (Itch Score 82.8). The government's own complaint data has a clear answer: the rules exist, but enforcing them is slow, unreliable and different in every state.</p>
+    <div class="bento">
+      <div class="tile t1 rise"><span class="ico" aria-hidden="true">⏳</span><span class="mono">Still stuck today</span><span class="big">₹<span class="count" data-to="$pending_cr">$pending_cr</span> cr</span><p>$pending_n applications and cases, 36% of everything ever claimed. Down only $chg% since Parliament was told $ls_n cases (₹$ls_cr cr) on 30 July 2026.</p></div>
+      <div class="tile t2 rise"><span class="ico" aria-hidden="true">🪙</span><span class="mono">Recovery</span><span class="big"><span class="count" data-to="$paise">$paise</span> paise</span><p>awarded per ₹1 claimed in decided cases (₹$disposed_settled cr of ₹$disposed_claim cr).</p></div>
+      <div class="tile t3 rise"><span class="ico" aria-hidden="true">📭</span><span class="mono">Never opened</span><span class="big"><span class="count" data-to="$never_n">$never_n</span></span><p>applications (₹$never_cr cr) that no council has looked at, every one over a year old. The Act allows 90 days.</p></div>
+      <div class="tile t4 rise"><span class="ico" aria-hidden="true">📈</span><span class="mono">Interest piling up</span><span class="big">₹<span class="count" data-to="$interest">$interest</span> cr</span><p>a year at the legal rate of 3× the RBI Bank Rate ($stat_rate%, compounded monthly).</p></div>
+      <div class="tile t5 rise"><span class="ico" aria-hidden="true">🏛️</span><span class="mono">Government buyers</span><span class="big"><span class="count" data-to="$g_rec">$g_rec</span>%</span><p>recovered from government and PSU buyers, against $p_rec% from private buyers, even though their average claim is ₹$g_avg lakh.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="funnel" style="background:#fff;border-block:2px solid var(--ink)">
+  <div class="wrap">
+    <p class="eyebrow mono"><span>02</span>RQ1 · Where the money went</p>
+    <h2 class="wipe">₹$claimed crore went in. <em class="serif">Here's</em> what came out.</h2>
+    <p class="intro rise">Every application filed on MSME Samadhaan since 2017, split by what happened to it. The average claim is ₹$avg_claim lakh, often months of revenue for a micro unit.</p>
+    <div class="toggle" role="group" aria-label="Measure funnel by">
+      <span class="ind" aria-hidden="true"></span>
+      <button type="button" aria-pressed="true" data-mode="cr">₹ amount</button>
+      <button type="button" aria-pressed="false" data-mode="n">Applications</button>
+    </div>
+    <div class="funnel" id="funnelBars">
+$funnel
+    </div>
+    <p class="note">Source: Ministry of MSME, MSME Samadhaan "All Category Amount Report", snapshot 9 Dec 2026. $rejected_pct% of applications were rejected; the reasons are not published.</p>
+  </div>
+</section>
+
+<section id="buyers">
+  <div class="wrap">
+    <p class="eyebrow mono"><span>03</span>RQ3 · Who pays worst</p>
+    <h2 class="wipe">The government owes the big tickets and <em class="serif">pays back least.</em></h2>
+    <div class="duo">
+      <div class="vs g rise"><span class="mono">Government &amp; PSU buyers</span><h3 style="font-size:30px;margin-top:8px">$g_share% of the money</h3><p style="margin:0">from only $g_n applications</p>
+        <dl><dt>Average claim</dt><dd>₹$g_avg lakh</dd><dt>Recovered when decided</dt><dd>$g_rec%</dd><dt>Rejected</dt><dd>$g_rej%</dd></dl></div>
+      <div class="vs p rise"><span class="mono">Private &amp; other buyers</span><h3 style="font-size:30px;margin-top:8px">$p_share% of the money</h3><p style="margin:0">from $p_n applications</p>
+        <dl><dt>Average claim</dt><dd>₹$p_avg lakh</dd><dt>Recovered when decided</dt><dd>$p_rec%</dd><dt>Rejected</dt><dd>$p_rej%</dd></dl></div>
+    </div>
+    <h3 style="margin-top:46px">Share of the claim awarded, by buyer type</h3>
+    <div class="cats" id="cats">
+$cats
+    </div>
+    <p class="note">Lilac = government / PSU · lime = private. Within Central PSUs, the PSUs of two ministries (Communications and Petroleum) account for $cpse_top2% of claims.</p>
+  </div>
+</section>
+
+<section id="states" style="background:var(--ink);color:var(--bg)">
+  <div class="wrap sticky-grid">
+    <div class="side">
+      <p class="eyebrow mono" style="color:var(--ink)"><span>04</span>RQ4 · Postcode lottery</p>
+      <h2 class="wipe" style="font-size:clamp(36px,4.6vw,60px)">Your state decides <em class="serif">your outcome.</em></h2>
+      <p style="color:#d8d5e6">Five states hold $top5% of the stuck money. KMeans (scikit-learn) on 21 states with 1,000+ filings finds three groups. Busier states are <i>not</i> more backlogged (Spearman ρ = $rho).</p>
+      <div class="chips" role="group" aria-label="Filter states by cluster">
+        <button class="chip" type="button" aria-pressed="true" data-f="all">All</button>
+        <button class="chip" type="button" aria-pressed="false" data-f="Backlogged"><span class="dot" style="background:var(--coral)"></span>Backlogged</button>
+        <button class="chip" type="button" aria-pressed="false" data-f="Steady deciders"><span class="dot" style="background:var(--mint)"></span>Steady deciders</button>
+        <button class="chip" type="button" aria-pressed="false" data-f="High recovery"><span class="dot" style="background:var(--sky)"></span>High recovery</button>
+      </div>
+      <div class="cluster-card" style="color:var(--ink)" id="clusterNote"><b>Backlogged (7 states):</b> $b_pend% of claimed money pending, $b_never% never opened, only $b_dec% decided. <b>Steady deciders:</b> decide $s_dec% but award $s_rec%. <b>High recovery:</b> $h_rec% recovery. Karnataka: ₹$ka_cr cr claimed, just $ka_pend% pending, $ka_rec% recovered.</div>
+    </div>
+    <div>
+      <p class="mono" style="color:#d8d5e6;margin-top:0">Pending ₹ crore · share of the state's claims still pending · 21 states with 1,000+ filings (all states in the <a href="/report/" style="color:var(--lime)">full report</a> and CSV)</p>
+      <div class="slist" id="slist" style="color:var(--ink)">
+$states
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="calc">
+  <div class="wrap">
+    <p class="eyebrow mono"><span>05</span>RQ2 · The cost of waiting</p>
+    <h2 class="wipe">What is a late invoice <em class="serif">really</em> worth?</h2>
+    <p class="intro rise">Section 16 of the MSMED Act charges late buyers compound interest at 3× the RBI Bank Rate ($bank% since 4 Dec 2026), with monthly rests. Try it on your own invoice (this uses only the numbers you enter).</p>
+    <div class="calc">
+      <form class="panel" id="calcForm" onsubmit="return false">
+        <label for="amt">Invoice amount (₹)</label>
+        <input id="amt" type="number" min="1000" step="1000" value="500000" inputmode="numeric" />
+        <label for="days">Days paid after the 45-day limit: <span id="daysOut">180</span></label>
+        <input id="days" type="range" min="15" max="1095" step="15" value="180" />
+        <label for="rate">RBI Bank Rate (%)</label>
+        <input id="rate" type="number" min="1" max="15" step="0.25" value="$bank" />
+      </form>
+      <div class="panel out" aria-live="polite">
+        <span class="mono">Interest the buyer legally owes</span>
+        <div class="res" id="calcRes">₹$calc0</div>
+        <p id="calcSub" style="margin:0">on top of ₹5,00,000, after 180 days late at 18.75% a year (compounded monthly).</p>
+        <p class="note">Realistic outcome via a council today: about $paise paise per ₹1 claimed, after a year or more.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="method" style="background:#fff;border-block:2px solid var(--ink)">
+  <div class="wrap sticky-grid">
+    <div class="side">
+      <p class="eyebrow mono"><span>06</span>Methodology</p>
+      <h2 class="wipe" style="font-size:clamp(36px,4.6vw,60px)">How I <em class="serif">know</em> this.</h2>
+      <p class="intro">A descriptive, comparative study of public government data, plus a review of policy documents. Real data only, nothing synthetic.</p>
+    </div>
+    <div class="steps">
+      <div class="step rise"><h3>Collect</h3><p><span class="code">fetch_samadhaan.py</span> downloads 8 public report pages from samadhaan.msme.gov.in (no login). The raw HTML is committed with SHA-256 hashes so every number can be checked.</p></div>
+      <div class="step rise"><h3>Parse &amp; validate</h3><p>Samadhaan prints "count amount" in one cell. <span class="code">parse_samadhaan.py</span> splits every cell, stops on any mismatch, and checks state rows against the national totals (₹0.03 crore rounding gap).</p></div>
+      <div class="step rise"><h3>Analyse</h3><p>Pandas ratios (recovery, pending share, decided share), scikit-learn KMeans (k = 3, standardised) to group the states, Spearman correlation, statutory interest at 3× the Bank Rate.</p></div>
+      <div class="step rise"><h3>Cross-check in SQL</h3><p>6 queries in a MySQL 8 schema, run on DuckDB (window functions, CTE-style subqueries) and exported to SQLite for BI tools. They give the same results as the Python.</p></div>
+      <div class="step rise"><h3>Triangulate</h3><p>Checked the headline numbers against Lok Sabha question 3028 (6 Aug 2026), the TReDS gazette S.O. 4845(E), CBDT Circular 1/2024 on s.43B(h), and the RBI policy of 4 Dec 2026.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="limits">
+  <div class="wrap">
+    <p class="eyebrow mono"><span>07</span>Limitations</p>
+    <h2 class="wipe">What this data <em class="serif">can't</em> tell us.</h2>
+    <div class="lims">
+      <div class="lim rise"><b>Only filed disputes</b>Most late payments never reach a council, so ₹$claimed crore is a lower bound.</div>
+      <div class="lim rise"><b>A single snapshot</b>Without filing and decision dates, time-to-decision can't be measured directly; the age buckets cover only unopened applications.</div>
+      <div class="lim rise"><b>Award ≠ cash</b>Awards may include s.16 interest (some states show over 100%), and enforcement after an award is not reported.</div>
+      <div class="lim rise"><b>No rejection reasons</b>Why 32% of applications are rejected is not published; "Other" buyers are a mixed bucket.</div>
+      <div class="lim rise"><b>ODR is not visible</b>New applications have gone to the ODR portal since 15 Oct 2025, which has no public dashboard.</div>
+      <div class="lim rise"><b>Clusters describe, not rank</b>k = 3 was chosen to be easy to interpret across 21 states, not as a league table of councils.</div>
+    </div>
+  </div>
+</section>
+
+<section id="recs" style="padding-top:40px">
+  <div class="wrap">
+    <p class="eyebrow mono"><span>08</span>Recommendations</p>
+    <h2 class="wipe">Make the 45-day rule <em class="serif">enforce itself.</em></h2>
+    <div class="recs">
+      <article class="rec rise"><span class="tag">R1 · MSME + GSTN</span><h3>Put the clock on the invoice</h3><p>Use the e-invoice acceptance date to flag MSE invoices unpaid after 45 days and alert both sides automatically.</p><span class="kpi">KPI: % of MSE invoices paid in 45 days</span></article>
+      <article class="rec rise"><span class="tag">R2 · MCA + SEBI</span><h3>Publish buyer payment-days</h3><p>A public score for listed companies and CPSEs built from MSME Form-1 and TReDS data. Naming slow payers is cheap and works.</p><span class="kpi">KPI: median days-to-pay, top 500 buyers</span></article>
+      <article class="rec rise"><span class="tag">R3 · State councils</span><h3>Service levels per council</h3><p>Publish median days-to-decision; clear the $never_n unopened applications in the 7 backlogged states first.</p><span class="kpi">KPI: never-opened applications → 0</span></article>
+      <article class="rec rise"><span class="tag">R4 · Finance + DPE</span><h3>Escrow for government dues</h3><p>Pay awards against ministries and PSUs from a central escrow, then recover the money from the department's budget.</p><span class="kpi">KPI: government recovery ≥ 80% (now $g_rec%)</span></article>
+      <article class="rec rise"><span class="tag">R5 · RBI + TReDS</span><h3>Measure use, not sign-ups</h3><p>$treds_2019% of $treds_n CPSEs joined TReDS by 2019, yet delays persist. Report invoices accepted per buyer.</p><span class="kpi">KPI: % of eligible invoices discounted</span></article>
+      <article class="rec rise"><span class="tag">R6 + R7 · Founders</span><h3>A receivables co-pilot</h3><p>Pre-check applications to cut the $rejected_pct% rejection rate, track the 45-day clock, send s.16 interest notices and offer one-click TReDS discounting.</p><span class="kpi">KPI: DSO of MSE users</span></article>
+    </div>
+    <p style="margin-top:36px"><a class="btn dark" href="/report/">Read the full report: methodology, tables &amp; sources →</a></p>
+  </div>
+</section>
+
+<section id="sources" style="background:#fff;border-top:2px solid var(--ink);padding:80px 0">
+  <div class="wrap">
+    <p class="eyebrow mono"><span>09</span>Sources</p>
+    <h2 style="font-size:clamp(32px,4vw,48px)">Every number has a <em class="serif">receipt.</em></h2>
+    <ol class="sources">
+      <li><a href="https://razorpay.com/m/fix-my-itch/">Razorpay, Fix My Itch</a>: "Why can't SMEs negotiate favorable payment terms with large buyers?" (B2B Services, Itch 82.8)</li>
+      <li><a href="https://samadhaan.msme.gov.in/MyMsme/MSEFC/MSEFC_Welcome.aspx">Ministry of MSME, MSME Samadhaan public reports</a> (snapshot 9 Dec 2026)</li>
+      <li><a href="https://sansad.in/getFile/lsapps/loksabhaquestions/annex/188/AU3028_5me0s9.pdf">Lok Sabha Unstarred Question 3028</a>, 6 Aug 2026</li>
+      <li><a href="https://www.indiacode.nic.in/handle/123456789/2013">MSMED Act 2006</a>, ss.15–24</li>
+      <li><a href="https://gazettetracker.com/g/CG-DL-E-07112024-258523">S.O. 4845(E), 7 Nov 2024</a>: TReDS onboarding mandate</li>
+      <li><a href="https://www.incometaxindia.gov.in/w/circular-no.-1/2024-circular-explaining-the-provisions-of-the-finance-act-2023">CBDT Circular 1/2024</a>: s.43B(h)</li>
+      <li><a href="https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2139800">PIB, MSME Day 2025</a>: ODR portal launch</li>
+      <li><a href="https://www.rbi.org.in/SCRIPTs/BS_PressReleaseDisplay.aspx?prid=64116">RBI Monetary Policy, 4 Dec 2026</a>: Bank Rate 6.25%</li>
+    </ol>
+  </div>
+</section>
+</main>
+$foot
+$scripts
+</body>
+</html>

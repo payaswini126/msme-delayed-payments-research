@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://msme-delayed-payments-research.vercel.app/sitemap.xml

@@ -1,0 +1,13 @@
+# Vercel only serves the static site/ folder; keep Python out so it is never detected.
+# Leading slashes anchor to the repo root (site/data/ and site/charts/ must still deploy).
+*.py
+requirements.txt
+/src/
+/sql/
+/data/
+/report/
+/outputs/
+/docs/
+/run_all.sh
+/.venv/
+__pycache__/
