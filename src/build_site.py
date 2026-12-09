@@ -21,7 +21,7 @@ FONTS = "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&fami
 TITLE = "Paid Late, Paid Less: MSME Delayed Payments Research"
 DESC = ("Research report on India's MSME delayed payments: 2.57 lakh claims worth Rs 55,244 crore, Rs 20,029 crore "
         "still stuck and 56 paise recovered per rupee.")
-REPORT_TITLE = "Full Report: Delayed Payments to India's Micro & Small Suppliers"
+REPORT_TITLE = "MSME Delayed Payments: Full Research Report"
 REPORT_DESC = ("Methodology, data, findings, limitations and 7 recommendations from the MSME Samadhaan delayed-payment "
                "data (snapshot 9 Dec 2026).")
 
